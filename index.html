@@ -357,10 +357,10 @@
 
     <script>
         // ==========================================
-        // 1. DỮ LIỆU TỪ VỰNG 19 CHỦ ĐỀ MỞ RỘNG (376 TỪ - GỒM 195 QUỐC GIA, THỦ ĐÔ & NGÔN NGỮ)
+        // 1. DỮ LIỆU TỪ VỰNG 19 CHỦ ĐỀ MỞ RỘNG 
         // ==========================================
         const VOCAB_DATA = [
-            // 1. Nhà cửa & Phòng ốc (10 từ)
+            // 1. Nhà cửa & Phòng ốc 
             { id: 1, topic: "house", topicName: "Nhà cửa & Phòng ốc", icon: "🏠", en: "Living room", phonetic: "/ˈlɪv.ɪŋ ruːm/", vi: "Phòng khách", exEn: "My family gathers in the living room every evening.", exVi: "Gia đình tôi quây quần ở phòng khách mỗi tối." },
             { id: 2, topic: "house", topicName: "Nhà cửa & Phòng ốc", icon: "🛏️", en: "Bedroom", phonetic: "/ˈbed.ruːm/", vi: "Phòng ngủ", exEn: "There is a large window in my bedroom.", exVi: "Có một cửa sổ lớn trong phòng ngủ của tôi." },
             { id: 3, topic: "house", topicName: "Nhà cửa & Phòng ốc", icon: "🍳", en: "Kitchen", phonetic: "/ˈkɪtʃ.ən/", vi: "Nhà bếp", exEn: "My mother is cooking dinner in the kitchen.", exVi: "Mẹ tôi đang nấu bữa tối trong nhà bếp." },
@@ -372,7 +372,7 @@
             { id: 112, topic: "house", topicName: "Nhà cửa & Phòng ốc", icon: "🏚️", en: "Basement", phonetic: "/ˈbeɪs.mənt/", vi: "Tầng hầm", exEn: "He turned the basement into a cozy home gym.", exVi: "Anh ấy đã biến tầng hầm thành phòng tập thể dục ấm cúng." },
             { id: 113, topic: "house", topicName: "Nhà cửa & Phòng ốc", icon: "🌻", en: "Backyard", phonetic: "/ˌbækˈjɑːd/", vi: "Sân sau", exEn: "The kids are playing with the dog in the backyard.", exVi: "Bọn trẻ đang chơi đùa với chú chó ở sân sau." },
 
-            // 2. Đồ dùng trong nhà (10 từ)
+            // 2. Đồ dùng trong nhà 
             { id: 7, topic: "furniture", topicName: "Đồ dùng trong nhà", icon: "🛋️", en: "Sofa", phonetic: "/ˈsəʊ.fə/", vi: "Ghế sô-pha", exEn: "This leather sofa is very comfortable.", exVi: "Chiếc ghế sô-pha da này rất êm ái." },
             { id: 8, topic: "furniture", topicName: "Đồ dùng trong nhà", icon: "❄️", en: "Refrigerator", phonetic: "/rɪˈfrɪdʒ.ər.eɪ.tər/", vi: "Tủ lạnh", exEn: "Put the fresh milk into the refrigerator.", exVi: "Hãy cất sữa tươi vào trong tủ lạnh." },
             { id: 9, topic: "furniture", topicName: "Đồ dùng trong nhà", icon: "🌬️", en: "Air conditioner", phonetic: "/ˈeə kənˌdɪʃ.ən.ər/", vi: "Máy điều hòa", exEn: "Turn on the air conditioner because it is hot.", exVi: "Hãy bật máy điều hòa lên vì trời nóng quá." },
@@ -384,7 +384,7 @@
             { id: 116, topic: "furniture", topicName: "Đồ dùng trong nhà", icon: "🪟", en: "Curtains", phonetic: "/ˈkɜː.tənz/", vi: "Rèm cửa", exEn: "Please draw the curtains to block the sunlight.", exVi: "Vui lòng kéo rèm cửa lại để che ánh nắng." },
             { id: 117, topic: "furniture", topicName: "Đồ dùng trong nhà", icon: "📚", en: "Bookshelf", phonetic: "/ˈbʊk.ʃelf/", vi: "Giá sách / Kệ sách", exEn: "His bookshelf is packed with history novels.", exVi: "Giá sách của anh ấy chật kín tiểu thuyết lịch sử." },
 
-            // 3. Học tập & Môn học (10 từ)
+            // 3. Học tập & Môn học 
             { id: 13, topic: "study", topicName: "Học tập & Môn học", icon: "📐", en: "Mathematics", phonetic: "/ˌmæθˈmæt.ɪks/", vi: "Môn Toán học", exEn: "Mathematics helps develop logical thinking.", exVi: "Môn Toán giúp phát triển tư duy logic." },
             { id: 14, topic: "study", topicName: "Học tập & Môn học", icon: "📚", en: "Literature", phonetic: "/ˈlɪt.rə.tʃər/", vi: "Môn Ngữ văn", exEn: "We read famous poems in Literature class.", exVi: "Chúng tôi đọc các bài thơ nổi tiếng trong giờ Ngữ văn." },
             { id: 15, topic: "study", topicName: "Học tập & Môn học", icon: "🧪", en: "Chemistry", phonetic: "/ˈkem.ɪ.stri/", vi: "Môn Hóa học", exEn: "We did an interesting experiment in Chemistry.", exVi: "Chúng tôi đã làm một thí nghiệm thú vị trong giờ Hóa học." },
@@ -396,7 +396,7 @@
             { id: 120, topic: "study", topicName: "Học tập & Môn học", icon: "🏛️", en: "History", phonetic: "/ˈhɪs.tər.i/", vi: "Môn Lịch sử", exEn: "Studying history helps us understand our roots.", exVi: "Học lịch sử giúp chúng ta hiểu về cội nguồn của mình." },
             { id: 121, topic: "study", topicName: "Học tập & Môn học", icon: "📖", en: "Dictionary", phonetic: "/ˈdɪk.ʃən.ər.i/", vi: "Quyển từ điển", exEn: "Look up unfamiliar words in your dictionary.", exVi: "Hãy tra những từ lạ trong quyển từ điển của bạn." },
 
-            // 4. Phương tiện giao thông (10 từ)
+            // 4. Phương tiện giao thông 
             { id: 19, topic: "transport", topicName: "Phương tiện giao thông", icon: "🛵", en: "Motorbike", phonetic: "/ˈməʊ.tə.baɪk/", vi: "Xe máy", exEn: "Always wear a helmet when riding a motorbike.", exVi: "Luôn đội mũ bảo hiểm khi đi xe máy." },
             { id: 20, topic: "transport", topicName: "Phương tiện giao thông", icon: "🚇", en: "Subway", phonetic: "/ˈsʌb.weɪ/", vi: "Tàu điện ngầm", exEn: "Taking the subway is fast and avoids traffic jams.", exVi: "Đi tàu điện ngầm rất nhanh và tránh được kẹt xe." },
             { id: 21, topic: "transport", topicName: "Phương tiện giao thông", icon: "✈️", en: "Airplane", phonetic: "/ˈeə.pleɪn/", vi: "Máy bay", exEn: "The airplane took off on time despite the rain.", exVi: "Máy bay đã cất cánh đúng giờ mặc cho trời mưa." },
@@ -408,7 +408,7 @@
             { id: 124, topic: "transport", topicName: "Phương tiện giao thông", icon: "🛳️", en: "Cruise ship", phonetic: "/ˈkruːz ˌʃɪp/", vi: "Tàu du lịch hạng sang", exEn: "They spent their honeymoon on a luxury cruise ship.", exVi: "Họ đã dành tuần trăng mật trên một con tàu du lịch sang trọng." },
             { id: 125, topic: "transport", topicName: "Phương tiện giao thông", icon: "🚒", en: "Fire truck", phonetic: "/ˈfaɪə trʌk/", vi: "Xe cứu hỏa", exEn: "The red fire truck arrived within five minutes.", exVi: "Chiếc xe cứu hỏa màu đỏ đã có mặt trong vòng năm phút." },
 
-            // 5. Rau củ quả & Thịt cá (10 từ)
+            // 5. Rau củ quả & Thịt cá 
             { id: 25, topic: "food", topicName: "Rau củ quả & Thịt cá", icon: "🥦", en: "Broccoli", phonetic: "/ˈbrɒk.əl.i/", vi: "Súp lơ xanh", exEn: "Broccoli is rich in vitamins and fiber.", exVi: "Súp lơ xanh rất giàu vitamin và chất xơ." },
             { id: 26, topic: "food", topicName: "Rau củ quả & Thịt cá", icon: "🥕", en: "Carrot", phonetic: "/ˈkær.ət/", vi: "Củ cà rốt", exEn: "Rabbits love eating crunchy fresh carrots.", exVi: "Loài thỏ rất thích ăn cà rốt tươi giòn." },
             { id: 27, topic: "food", topicName: "Rau củ quả & Thịt cá", icon: "🍉", en: "Watermelon", phonetic: "/ˈwɔː.təˌmel.ən/", vi: "Quả dưa hấu", exEn: "Watermelon is super refreshing in the summer.", exVi: "Dưa hấu giải nhiệt cực kỳ tốt vào mùa hè." },
@@ -420,7 +420,7 @@
             { id: 128, topic: "food", topicName: "Rau củ quả & Thịt cá", icon: "🍗", en: "Chicken breast", phonetic: "/ˈtʃɪk.ɪn brest/", vi: "Ức gà", exEn: "Athletes often eat boiled chicken breast for protein.", exVi: "Các vận động viên thường ăn ức gà luộc để bổ sung đạm." },
             { id: 129, topic: "food", topicName: "Rau củ quả & Thịt cá", icon: "🥑", en: "Avocado", phonetic: "/ˌæv.əˈkɑː.dəʊ/", vi: "Quả bơ", exEn: "Avocado on toast is a popular healthy breakfast.", exVi: "Bánh mì nướng phết bơ là bữa sáng lành mạnh phổ biến." },
 
-            // 6. Món ăn nhà hàng (10 từ)
+            // 6. Món ăn nhà hàng 
             { id: 31, topic: "restaurant", topicName: "Món ăn nhà hàng", icon: "🥩", en: "Beefsteak", phonetic: "/ˈbiːf.steɪk/", vi: "Bò bít tết", exEn: "I would like my beefsteak medium rare, please.", exVi: "Tôi muốn món bò bít tết của mình chín vừa." },
             { id: 32, topic: "restaurant", topicName: "Món ăn nhà hàng", icon: "🍝", en: "Spaghetti", phonetic: "/spəˈɡet.i/", vi: "Mì Ý sốt bò bằm", exEn: "Kids always enjoy eating spaghetti with tomato sauce.", exVi: "Trẻ em luôn thích ăn mì Ý với sốt cà chua." },
             { id: 33, topic: "restaurant", topicName: "Món ăn nhà hàng", icon: "🥗", en: "Appetizer", phonetic: "/ˈæp.ə.taɪ.zər/", vi: "Món khai vị", exEn: "We ordered spring rolls as an appetizer.", exVi: "Chúng tôi đã gọi món chả giò làm món khai vị." },
@@ -432,7 +432,7 @@
             { id: 132, topic: "restaurant", topicName: "Món ăn nhà hàng", icon: "🍣", en: "Sushi platter", phonetic: "/ˈsuː.ʃi ˌplæt.ər/", vi: "Đĩa sushi tổng hợp", exEn: "We shared a fresh sushi platter at the Japanese restaurant.", exVi: "Chúng tôi đã dùng chung một đĩa sushi tươi tại nhà hàng Nhật." },
             { id: 133, topic: "restaurant", topicName: "Món ăn nhà hàng", icon: "💵", en: "Bill / Check", phonetic: "/bɪl/", vi: "Hóa đơn thanh toán", exEn: "Excuse me, could you bring us the bill please?", exVi: "Xin lỗi, bạn có thể mang cho chúng tôi hóa đơn được không?" },
 
-            // 7. Thức uống (10 từ)
+            // 7. Thức uống 
             { id: 37, topic: "drinks", topicName: "Thức uống", icon: "☕", en: "Iced coffee", phonetic: "/aɪst ˈkɒf.i/", vi: "Cà phê đá", exEn: "Vietnamese iced coffee is famous around the world.", exVi: "Cà phê đá Việt Nam nổi tiếng khắp thế giới." },
             { id: 38, topic: "drinks", topicName: "Thức uống", icon: "🍊", en: "Orange juice", phonetic: "/ˈɒr.ɪndʒ dʒuːs/", vi: "Nước ép cam", exEn: "A glass of fresh orange juice gives you energy.", exVi: "Một ly nước cam tươi mang lại năng lượng cho bạn." },
             { id: 39, topic: "drinks", topicName: "Thức uống", icon: "🧋", en: "Bubble tea", phonetic: "/ˈbʌb.əl tiː/", vi: "Trà sữa trân châu", exEn: "Young people love drinking bubble tea on weekends.", exVi: "Các bạn trẻ rất thích uống trà sữa trân châu vào cuối tuần." },
@@ -444,7 +444,7 @@
             { id: 136, topic: "drinks", topicName: "Thức uống", icon: "🍫", en: "Hot chocolate", phonetic: "/ˌhɒt ˈtʃɒk.lət/", vi: "Sô-cô-la nóng", exEn: "She enjoys a mug of hot chocolate in winter.", exVi: "Cô ấy thích thưởng thức một cốc sô-cô-la nóng vào mùa đông." },
             { id: 137, topic: "drinks", topicName: "Thức uống", icon: "🥛", en: "Soy milk", phonetic: "/ˈsɔɪ ˌmɪlk/", vi: "Sữa đậu nành", exEn: "Many people drink warm soy milk for breakfast.", exVi: "Nhiều người uống sữa đậu nành ấm vào bữa sáng." },
 
-            // 8. Thời tiết (10 từ)
+            // 8. Thời tiết 
             { id: 43, topic: "weather", topicName: "Thời tiết", icon: "⛈️", en: "Thunderstorm", phonetic: "/ˈθʌn.də.stɔːm/", vi: "Giông bão sấm sét", exEn: "Stay indoors during a heavy thunderstorm.", exVi: "Hãy ở trong nhà khi có giông bão sấm sét lớn." },
             { id: 44, topic: "weather", topicName: "Thời tiết", icon: "🌤️", en: "Partly cloudy", phonetic: "/ˈpɑːt.li ˈklaʊ.di/", vi: "Có mây rải rác", exEn: "The weather forecast says it will be partly cloudy.", exVi: "Dự báo thời tiết nói trời sẽ có mây rải rác." },
             { id: 45, topic: "weather", topicName: "Thời tiết", icon: "💦", en: "Humid", phonetic: "/ˈhjuː.mɪd/", vi: "Ẩm ướt, nồm ẩm", exEn: "The air feels very hot and humid today.", exVi: "Không khí hôm nay cảm giác rất nóng và ẩm ướt." },
@@ -456,7 +456,7 @@
             { id: 140, topic: "weather", topicName: "Thời tiết", icon: "🍃", en: "Breezy", phonetic: "/ˈbriː.zi/", vi: "Có gió hiu hiu mát", exEn: "It is a lovely, breezy afternoon by the beach.", exVi: "Đây là một buổi chiều mát mẻ lộng gió bên bãi biển." },
             { id: 141, topic: "weather", topicName: "Thời tiết", icon: "🧊", en: "Hailstorm", phonetic: "/ˈheɪl.stɔːm/", vi: "Trận mưa đá", exEn: "The sudden hailstorm damaged several parked cars.", exVi: "Trận mưa đá bất ngờ đã làm hư hại một số xe đang đỗ." },
 
-            // 9. Các chứng bệnh (10 từ)
+            // 9. Các chứng bệnh 
             { id: 49, topic: "health", topicName: "Các chứng bệnh", icon: "🤕", en: "Headache", phonetic: "/ˈhed.eɪk/", vi: "Chứng đau đầu", exEn: "I have a terrible headache after working all day.", exVi: "Tôi bị đau đầu dữ dội sau khi làm việc cả ngày." },
             { id: 50, topic: "health", topicName: "Các chứng bệnh", icon: "🤒", en: "High fever", phonetic: "/haɪ ˈfiː.vər/", vi: "Sốt cao", exEn: "The child has a high fever and needs medicine.", exVi: "Đứa trẻ đang bị sốt cao và cần uống thuốc." },
             { id: 51, topic: "health", topicName: "Các chứng bệnh", icon: "🤧", en: "Runny nose", phonetic: "/ˌrʌn.i ˈnəʊz/", vi: "Sổ mũi", exEn: "A runny nose and sneezing are signs of a cold.", exVi: "Sổ mũi và hắt hơi là dấu hiệu của cảm lạnh." },
@@ -468,7 +468,7 @@
             { id: 144, topic: "health", topicName: "Các chứng bệnh", icon: "🩹", en: "Allergy", phonetic: "/ˈæl.ə.dʒi/", vi: "Chứng dị ứng", exEn: "He has a strong pollen allergy in spring.", exVi: "Anh ấy bị dị ứng phấn hoa nặng vào mùa xuân." },
             { id: 145, topic: "health", topicName: "Các chứng bệnh", icon: "😴", en: "Insomnia", phonetic: "/ɪnˈsɒm.ni.ə/", vi: "Chứng mất ngủ", exEn: "Drinking coffee late at night may trigger insomnia.", exVi: "Uống cà phê muộn vào ban đêm có thể gây mất ngủ." },
 
-            // 10. Âm nhạc (9 từ)
+            // 10. Âm nhạc 
             { id: 55, topic: "music", topicName: "Âm nhạc", icon: "🎸", en: "Acoustic guitar", phonetic: "/əˌkuː.stɪk ɡɪˈtɑːr/", vi: "Đàn ghi-ta thùng", exEn: "He plays the acoustic guitar very skillfully.", exVi: "Anh ấy chơi đàn ghi-ta thùng rất điêu luyện." },
             { id: 56, topic: "music", topicName: "Âm nhạc", icon: "🎤", en: "Concert", phonetic: "/ˈkɒn.sət/", vi: "Buổi hòa nhạc / Đêm nhạc", exEn: "Thousands of fans attended the live concert.", exVi: "Hàng ngàn người hâm mộ đã tham dự đêm nhạc trực tiếp." },
             { id: 57, topic: "music", topicName: "Âm nhạc", icon: "🎹", en: "Melody", phonetic: "/ˈmel.ə.di/", vi: "Giai điệu bài hát", exEn: "This song has a very sweet and catchy melody.", exVi: "Bài hát này có giai điệu rất ngọt ngào và bắt tai." },
@@ -479,7 +479,7 @@
             { id: 149, topic: "music", topicName: "Âm nhạc", icon: "🎧", en: "Rhythm", phonetic: "/ˈrɪð.əm/", vi: "Nhịp điệu", exEn: "Everyone started dancing to the upbeat rhythm.", exVi: "Mọi người bắt đầu nhảy theo nhịp điệu sôi động." },
             { id: 150, topic: "music", topicName: "Âm nhạc", icon: "🎺", en: "Orchestra", phonetic: "/ˈɔː.kɪ.strə/", vi: "Dàn nhạc giao hưởng", exEn: "The orchestra performed brilliantly at the opera house.", exVi: "Dàn nhạc giao hưởng đã biểu diễn xuất sắc tại nhà hát lớn." },
 
-            // 11. Thời trang (10 từ)
+            // 11. Thời trang 
             { id: 59, topic: "fashion", topicName: "Thời trang", icon: "👔", en: "Suit and tie", phonetic: "/suːt ænd taɪ/", vi: "Bộ com-lê và cà vạt", exEn: "He wore a black suit and tie to the wedding.", exVi: "Anh ấy mặc bộ com-lê đen và thắt cà vạt dự đám cưới." },
             { id: 60, topic: "fashion", topicName: "Thời trang", icon: "👟", en: "Sneakers", phonetic: "/ˈsniː.kəz/", vi: "Giày thể thao", exEn: "A pair of white sneakers goes well with jeans.", exVi: "Một đôi giày thể thao trắng rất hợp với quần bò." },
             { id: 61, topic: "fashion", topicName: "Thời trang", icon: "🧥", en: "Jacket", phonetic: "/ˈdʒæk.ɪt/", vi: "Áo khoác", exEn: "Zip up your jacket to keep warm.", exVi: "Kéo khóa áo khoác lên để giữ ấm nhé." },
@@ -491,7 +491,7 @@
             { id: 153, topic: "fashion", topicName: "Thời trang", icon: "⌚", en: "Wristwatch", phonetic: "/ˈrɪst.wɒtʃ/", vi: "Đồng hồ đeo tay", exEn: "My grandfather gave me a classic wristwatch.", exVi: "Ông nội đã tặng cho tôi một chiếc đồng hồ đeo tay cổ điển." },
             { id: 154, topic: "fashion", topicName: "Thời trang", icon: "👖", en: "Denim jeans", phonetic: "/ˈden.ɪm dʒiːnz/", vi: "Quần bò (quần jean)", exEn: "Blue denim jeans never go out of fashion.", exVi: "Quần bò xanh không bao giờ lỗi mốt." },
 
-            // 12. Các con vật (10 từ)
+            // 12. Các con vật 
             { id: 65, topic: "animals", topicName: "Các con vật", icon: "🦁", en: "African lion", phonetic: "/ˈæf.rɪ.kən ˈlaɪ.ən/", vi: "Sư tử châu Phi", exEn: "The African lion is known as the king of the jungle.", exVi: "Sư tử châu Phi được mệnh danh là chúa sơn lâm." },
             { id: 66, topic: "animals", topicName: "Các con vật", icon: "🐘", en: "Asian elephant", phonetic: "/ˈeɪ.ʒən ˈel.ɪ.fənt/", vi: "Voi châu Á", exEn: "Asian elephants use their long trunks to drink water.", exVi: "Voi châu Á dùng chiếc vòi dài để uống nước." },
             { id: 67, topic: "animals", topicName: "Các con vật", icon: "🐬", en: "Dolphin", phonetic: "/ˈdɒl.fɪn/", vi: "Cá heo", exEn: "Dolphins are extremely intelligent marine mammals.", exVi: "Cá heo là loài động vật có vú ở biển vô cùng thông minh." },
@@ -503,7 +503,7 @@
             { id: 157, topic: "animals", topicName: "Các con vật", icon: "🦘", en: "Kangaroo", phonetic: "/ˌkæŋ.ɡəˈruː/", vi: "Chuột túi (Kangaroo)", exEn: "Kangaroos carry their babies in a front pouch.", exVi: "Chuột túi mang con của chúng trong chiếc túi phía trước bụng." },
             { id: 158, topic: "animals", topicName: "Các con vật", icon: "🐳", en: "Blue whale", phonetic: "/ˌbluː ˈweɪl/", vi: "Cá voi xanh", exEn: "The blue whale is the largest animal on Earth.", exVi: "Cá voi xanh là loài động vật lớn nhất trên Trái Đất." },
 
-            // 13. Các loài cây (10 từ)
+            // 13. Các loài cây 
             { id: 71, topic: "trees", topicName: "Các loài cây", icon: "🌴", en: "Coconut palm", phonetic: "/ˈkəʊ.kə.nʌt pɑːm/", vi: "Cây dừa", exEn: "Tall coconut palms sway gently in the coastal breeze.", exVi: "Những rặng dừa cao vút đung đưa nhẹ theo gió biển." },
             { id: 72, topic: "trees", topicName: "Các loài cây", icon: "🎋", en: "Green bamboo", phonetic: "/ɡriːn ˈbæm.buː/", vi: "Cây tre xanh", exEn: "Green bamboo symbolizes resilience and strength.", exVi: "Cây tre xanh tượng trưng cho sự kiên cường và sức mạnh." },
             { id: 73, topic: "trees", topicName: "Các loài cây", icon: "🌲", en: "Pine tree", phonetic: "/paɪn triː/", vi: "Cây thông", exEn: "Pine trees stay green throughout the cold winter.", exVi: "Cây thông vẫn xanh tươi suốt cả mùa đông lạnh giá." },
@@ -515,7 +515,7 @@
             { id: 161, topic: "trees", topicName: "Các loài cây", icon: "🌲", en: "Cedar tree", phonetic: "/ˈsiː.dər triː/", vi: "Cây tuyết tùng", exEn: "Cedar wood has a pleasant natural fragrance.", exVi: "Gỗ tuyết tùng có mùi thơm tự nhiên rất dễ chịu." },
             { id: 162, topic: "trees", topicName: "Các loài cây", icon: "🌴", en: "Mangrove", phonetic: "/ˈmæŋ.ɡrəʊv/", vi: "Cây đước / Rừng ngập mặn", exEn: "Mangrove forests protect coastlines from big waves.", exVi: "Rừng ngập mặn bảo vệ đường bờ biển khỏi sóng lớn." },
 
-            // 14. Các loài hoa (10 từ)
+            // 14. Các loài hoa 10 từ)
             { id: 77, topic: "flowers", topicName: "Các loài hoa", icon: "🌹", en: "Red rose", phonetic: "/red rəʊz/", vi: "Hoa hồng đỏ", exEn: "A single red rose expresses deep romance.", exVi: "Một bông hoa hồng đỏ thể hiện tình cảm lãng mạn sâu sắc." },
             { id: 78, topic: "flowers", topicName: "Các loài hoa", icon: "🌸", en: "Cherry blossom", phonetic: "/ˈtʃer.i ˈblɒs.əm/", vi: "Hoa anh đào", exEn: "Cherry blossoms bloom brilliantly every spring.", exVi: "Hoa anh đào nở rực rỡ vào mỗi dịp mùa xuân." },
             { id: 79, topic: "flowers", topicName: "Các loài hoa", icon: "🪷", en: "Pink lotus", phonetic: "/pɪŋk ˈləʊ.təs/", vi: "Hoa sen hồng", exEn: "The pink lotus rises purely from the muddy pond.", exVi: "Hoa sen hồng vươn lên tinh khiết từ đầm lầy bùn đất." },
@@ -527,7 +527,7 @@
             { id: 165, topic: "flowers", topicName: "Các loài hoa", icon: "🌼", en: "Marigold", phonetic: "/ˈmær.ɪ.ɡəʊld/", vi: "Hoa cúc vạn thọ", exEn: "Bright yellow marigolds are popular during Tet holiday.", exVi: "Hoa cúc vạn thọ vàng rực rất được ưa chuộng vào dịp Tết." },
             { id: 166, topic: "flowers", topicName: "Các loài hoa", icon: "🤍", en: "Jasmine", phonetic: "/ˈdʒæz.mɪn/", vi: "Hoa nhài (hoa lài)", exEn: "White jasmine flowers release a sweet fragrance at night.", exVi: "Hoa nhài trắng tỏa hương thơm ngọt ngào vào ban đêm." },
 
-            // 15. Thể thao (12 từ)
+            // 15. Thể thao 
             { id: 83, topic: "sports", topicName: "Thể thao", icon: "🧤", en: "Goalkeeper", phonetic: "/ˈɡəʊlˌkiː.pər/", vi: "Thủ môn bóng đá", exEn: "The goalkeeper made a brilliant save in the final minute.", exVi: "Thủ môn đã có pha cứu thua xuất thần ở phút cuối cùng." },
             { id: 84, topic: "sports", topicName: "Thể thao", icon: "🏀", en: "Basketball", phonetic: "/ˈbɑː.skɪt.bɔːl/", vi: "Môn bóng rổ", exEn: "They enjoy playing basketball after school.", exVi: "Họ thích chơi bóng rổ sau giờ tan học." },
             { id: 85, topic: "sports", topicName: "Thể thao", icon: "🎾", en: "Tennis", phonetic: "/ˈten.ɪs/", vi: "Môn quần vợt (Tennis)", exEn: "Playing tennis requires agility and speed.", exVi: "Chơi quần vợt đòi hỏi sự nhanh nhẹn và tốc độ." },
@@ -555,7 +555,7 @@
             { id: 171, topic: "phrasal_verbs", topicName: "Cụm động từ (Phrasal Verbs)", icon: "🤝", en: "Get along with", phonetic: "/ɡet əˈlɒŋ wɪð/", vi: "Hòa thuận với ai đó", exEn: "She gets along well with all of her classmates.", exVi: "Cô ấy rất hòa thuận với tất cả bạn cùng lớp." },
             { id: 172, topic: "phrasal_verbs", topicName: "Cụm động từ (Phrasal Verbs)", icon: "📅", en: "Put off", phonetic: "/pʊt ɒf/", vi: "Trì hoãn, dời lại", exEn: "They decided to put off the outdoor picnic due to rain.", exVi: "Họ quyết định dời buổi dã ngoại ngoài trời lại vì trời mưa." },
 
-            // 17. Thành ngữ thông dụng (Common Idioms - 9 thành ngữ)
+            // 17. Thành ngữ thông dụng (Common Idioms )
             { id: 101, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🍰", en: "A piece of cake", phonetic: "/ə piːs əv keɪk/", vi: "Dễ như ăn bánh (rất dễ dàng)", exEn: "The English test today was a piece of cake for me.", exVi: "Bài kiểm tra tiếng Anh hôm nay dễ như ăn bánh đối với tôi." },
             { id: 102, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🌧️", en: "Under the weather", phonetic: "/ˈʌn.dər ðə ˈweð.ər/", vi: "Cảm thấy không khỏe, hơi ốm", exEn: "I am feeling a bit under the weather today.", exVi: "Hôm nay tôi cảm thấy trong người hơi không khỏe." },
             { id: 103, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🍀", en: "Break a leg", phonetic: "/breɪk ə leɡ/", vi: "Chúc may mắn nhé!", exEn: "You will do great in the interview, break a leg!", exVi: "Bạn sẽ làm tốt trong buổi phỏng vấn thôi, chúc may mắn nhé!" },
@@ -566,7 +566,7 @@
             { id: 175, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🤐", en: "Spill the beans", phonetic: "/spɪl ðə biːnz/", vi: "Tiết lộ bí mật", exEn: "Please do not spill the beans about the surprise party!", exVi: "Làm ơn đừng tiết lộ bí mật về bữa tiệc bất ngờ nhé!" },
             { id: 176, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "💪", en: "Bite the bullet", phonetic: "/baɪt ðə ˈbʊl.ɪt/", vi: "Cắn răng chịu đựng / Dũng cảm đối mặt", exEn: "I hate going to the dentist, so I just have to bite the bullet.", exVi: "Tôi ghét đi khám răng nên đành phải dũng cảm đối mặt thôi." },
 
-            // 18. Giao tiếp công sở (Office & Work - 9 từ)
+            // 18. Giao tiếp công sở (Office & Work )
             { id: 106, topic: "office", topicName: "Giao tiếp công sở", icon: "📊", en: "Presentation", phonetic: "/ˌprez.ənˈteɪ.ʃən/", vi: "Bài thuyết trình", exEn: "She gave an impressive presentation to the clients.", exVi: "Cô ấy đã có một bài thuyết trình ấn tượng trước khách hàng." },
             { id: 107, topic: "office", topicName: "Giao tiếp công sở", icon: "⏳", en: "Deadline", phonetic: "/ˈded.laɪn/", vi: "Hạn chót hoàn thành", exEn: "We must submit the project report before the deadline.", exVi: "Chúng ta phải nộp báo cáo dự án trước hạn chót." },
             { id: 108, topic: "office", topicName: "Giao tiếp công sở", icon: "🤝", en: "Colleague", phonetic: "/ˈkɒl.iːɡ/", vi: "Đồng nghiệp", exEn: "My colleagues are always supportive and friendly.", exVi: "Các đồng nghiệp của tôi luôn hỗ trợ và thân thiện." },
@@ -577,7 +577,7 @@
             { id: 180, topic: "office", topicName: "Giao tiếp công sở", icon: "💬", en: "Feedback", phonetic: "/ˈfiːd.bæk/", vi: "Ý kiến phản hồi", exEn: "Customer feedback helps us improve our product quality.", exVi: "Ý kiến phản hồi của khách hàng giúp chúng tôi cải thiện chất lượng sản phẩm." },
             { id: 181, topic: "office", topicName: "Giao tiếp công sở", icon: "👥", en: "Recruitment", phonetic: "/rɪˈkruːt.mənt/", vi: "Công tác tuyển dụng", exEn: "The recruitment team is interviewing candidates this week.", exVi: "Đội ngũ tuyển dụng đang phỏng vấn các ứng viên trong tuần này." },
 
-            // 19. 195 Quốc gia, Thủ đô & Ngôn ngữ (195 mục)
+            // 19. 195 Quốc gia, Thủ đô & Ngôn ngữ 
             {"id": 182, "topic": "countries", "topicName": "195 Quốc gia, Thủ đô & Ngôn ngữ", "icon": "🌏", "en": "Afghanistan", "phonetic": "[Thủ đô: Kabul]", "vi": "Afghanistan • Thủ đô: Kabul (Châu Á • Ngôn ngữ: Tiếng Pashto, Tiếng Dari)", "exEn": "The capital of Afghanistan is Kabul, located in Châu Á, where Pashto, Dari is spoken.", "exVi": "Thủ đô của Afghanistan là Kabul (Châu Á), ngôn ngữ chính là Tiếng Pashto, Tiếng Dari."},
             {"id": 183, "topic": "countries", "topicName": "195 Quốc gia, Thủ đô & Ngôn ngữ", "icon": "🌍", "en": "Egypt", "phonetic": "[Thủ đô: Cairo]", "vi": "Ai Cập • Thủ đô: Cairo (Châu Phi • Ngôn ngữ: Tiếng Ả Rập)", "exEn": "The capital of Egypt is Cairo, located in Châu Phi, where Arabic is spoken.", "exVi": "Thủ đô của Ai Cập là Cairo (Châu Phi), ngôn ngữ chính là Tiếng Ả Rập."},
             {"id": 184, "topic": "countries", "topicName": "195 Quốc gia, Thủ đô & Ngôn ngữ", "icon": "🇪🇺", "en": "Albania", "phonetic": "[Thủ đô: Tirana]", "vi": "Albania • Thủ đô: Tirana (Châu Âu • Ngôn ngữ: Tiếng Albania)", "exEn": "The capital of Albania is Tirana, located in Châu Âu, where Albanian is spoken.", "exVi": "Thủ đô của Albania là Tirana (Châu Âu), ngôn ngữ chính là Tiếng Albania."},
