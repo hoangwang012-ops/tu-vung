@@ -7,19 +7,32 @@
     <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
     <!-- Font Awesome Icons -->
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">z
     <!-- Google Fonts: Inter -->
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        body {
+         html {
+            font-size: 22px;
+        }
+
+
+body {
             font-family: 'Inter', sans-serif;
             background: linear-gradient(135deg, #f0f7ff 0%, #e6eeff 50%, #f3e8ff 100%);
             min-height: 100vh;
             color: #1e293b;
-            -webkit-tap-highlight-color: transparent;
+            -webkit-tap-highlight-color: transparent;font-size: 22px;
+
         }
 
-        .vocab-card {
+        
+       
+        }
+
+
+
+
+.vocab-card {
             transition: all 0.25s cubic-bezier(0.4, 0, 0.2, 1);
         }
         .vocab-card:hover {
@@ -228,39 +241,42 @@
                         <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-scale-balanced"></i></span>
                         <span>4. Tìm Đồng nghĩa / Trái nghĩa</span>
                     </button>
+                    <button onclick="selectExerciseMode('homophones_quiz')" id="ex-btn-homophones_quiz" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
+                        <span class="w-7 h-7 rounded-lg bg-pink-100 text-pink-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-ear-listen"></i></span>
+                        <span>5. Trắc nghiệm Từ đồng âm</span>
+                    </button>
+
                     <button onclick="selectExerciseMode('en_to_vi_sent')" id="ex-btn-en_to_vi_sent" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
                         <span class="w-7 h-7 rounded-lg bg-emerald-100 text-emerald-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-language"></i></span>
-                        <span>5. Dịch câu: Anh → Việt</span>
+                        <span>6. Dịch câu: Anh → Việt</span>
                     </button>
                     <button onclick="selectExerciseMode('vi_to_en_sent')" id="ex-btn-vi_to_en_sent" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
                         <span class="w-7 h-7 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-comments"></i></span>
-                        <span>6. Dịch câu: Việt → Anh</span>
+                        <span>7. Dịch câu: Việt → Anh</span>
                     </button>
-                    <button onclick="selectExerciseMode('riddles_quiz')" id="ex-btn-riddles_quiz" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-brain"></i></span>
-                        <span>7. Câu đố vui Tiếng Anh (Riddles)</span>
+                    <button onclick="selectExerciseMode('fill_in_ex')" id="ex-btn-fill_in_ex" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
+                        <span class="w-7 h-7 rounded-lg bg-fuchsia-100 text-fuchsia-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-pen-to-square"></i></span>
+                        <span>8. Điền từ vào chỗ trống</span>
                     </button>
+
                     <button onclick="selectExerciseMode('listen_word')" id="ex-btn-listen_word" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
                         <span class="w-7 h-7 rounded-lg bg-cyan-100 text-cyan-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-ear-listen"></i></span>
-                        <span>8. Nghe và chọn từ đúng</span>
+                        <span>9. Nghe và chọn từ đúng</span>
                     </button>
                     <button onclick="selectExerciseMode('listen_passage')" id="ex-btn-listen_passage" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
                         <span class="w-7 h-7 rounded-lg bg-teal-100 text-teal-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-headphones"></i></span>
-                        <span>9. Nghe đoạn văn & chọn câu đúng</span>
+                        <span>10. Nghe đoạn văn & chọn câu đúng</span>
                     </button>
-                    <button onclick="selectExerciseMode('crossword')" id="ex-btn-crossword" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-violet-100 text-violet-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-table-cells"></i></span>
-                        <span>10. Giải Ô Chữ Tiếng Anh (Crossword)</span>
-                    </button>
-                     <button onclick="selectExerciseMode('homophones_quiz')" id="ex-btn-homophones_quiz" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-pink-100 text-pink-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-ear-listen"></i></span>
-                        <span>11. Trắc nghiệm Từ đồng âm</span>
+                    <button onclick="selectExerciseMode('riddles_quiz')" id="ex-btn-riddles_quiz" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
+                        <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-brain"></i></span>
+                        <span>11. Câu đố vui Tiếng Anh (Riddles)</span>
                     </button>
 
-<button onclick="selectExerciseMode('fill_in_ex')" id="ex-btn-fill_in_ex" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-fuchsia-100 text-fuchsia-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-pen-to-square"></i></span>
-                        <span>12. Điền từ vào chỗ trống</span>
+<button onclick="selectExerciseMode('crossword')" id="ex-btn-crossword" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
+                        <span class="w-7 h-7 rounded-lg bg-violet-100 text-violet-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-table-cells"></i></span>
+                        <span>12. Giải Ô Chữ Tiếng Anh (Crossword)</span>
                     </button>
+                    
                 </div>
             </div>
 
@@ -1037,6 +1053,32 @@
             { id: 580, topic: "homophones", topicName: "Các cặp từ đồng âm (Homophones)", icon: "👻", en: "Soul / Sole", phonetic: "/səʊl/", vi: "Tâm hồn / Đế giày, duy nhất", exEn: "Music touches the human soul, even when you walk on worn soles.", exVi: "Âm nhạc chạm đến tâm hồn con người, ngay cả khi bạn bước đi trên đôi đế giày đã mòn." },
             { id: 581, topic: "homophones", topicName: "Các cặp từ đồng âm (Homophones)", icon: "🦊", en: "Tail / Tale", phonetic: "/teɪl/", vi: "Cái đuôi / Câu chuyện kể", exEn: "The fairy tale tells a story about a fox with a golden tail.", exVi: "Câu chuyện cổ tích kể về một chú cáo có chiếc đuôi bằng vàng." },
             { id: 582, topic: "homophones", topicName: "Các cặp từ đồng âm (Homophones)", icon: "🌦️", en: "Weather / Whether", phonetic: "/ˈweð.ər/", vi: "Thời tiết / Liệu rằng, có hay không", exEn: "We will go camping tomorrow whether the weather is sunny or cloudy.", exVi: "Ngày mai chúng tôi vẫn sẽ đi cắm trại bất kể thời tiết nắng hay nhiều mây." },
+            // 25. Các cặp từ đồng âm (Homophones - id: 553 -> 577)
+            { id: 553, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🌊", en: "Sea / See", phonetic: "/siː/", vi: "Biển cả / Nhìn thấy (Đồng âm)", exEn: "I can see the blue sea from my hotel balcony.", exVi: "Tôi có thể nhìn thấy biển xanh từ ban công khách sạn." },
+            { id: 554, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "☀️", en: "Sun / Son", phonetic: "/sʌn/", vi: "Mặt trời / Con trai (Đồng âm)", exEn: "My son loves playing soccer under the warm sun.", exVi: "Con trai tôi rất thích chơi bóng đá dưới ánh mặt trời ấm áp." },
+            { id: 555, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🌸", en: "Flower / Flour", phonetic: "/ˈflaʊ.ər/", vi: "Bông hoa / Bột mì (Đồng âm)", exEn: "She put a fresh flower next to the bag of wheat flour.", exVi: "Cô ấy đặt một bông hoa tươi bên cạnh túi bột mì." },
+            { id: 556, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "✍️", en: "Write / Right", phonetic: "/raɪt/", vi: "Viết / Đúng, bên phải (Đồng âm)", exEn: "Please write your answer on the right side of the page.", exVi: "Vui lòng viết câu trả lời của bạn ở phía bên phải trang giấy." },
+            { id: 557, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🥩", en: "Meat / Meet", phonetic: "/miːt/", vi: "Thịt / Gặp gỡ (Đồng âm)", exEn: "Let's meet at the grill restaurant to eat some tender meat.", exVi: "Chúng ta hãy gặp nhau ở quán nướng để ăn ít thịt mềm nhé." },
+            { id: 558, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "👂", en: "Hear / Here", phonetic: "/hɪər/", vi: "Nghe thấy / Ở đây (Đồng âm)", exEn: "Come over here so you can hear the music clearly.", exVi: "Lại đây đi để bạn có thể nghe rõ tiếng nhạc." },
+            { id: 559, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "📅", en: "Week / Weak", phonetic: "/wiːk/", vi: "Tuần lễ / Yếu ớt (Đồng âm)", exEn: "After being sick for a week, he still felt a bit weak.", exVi: "Sau khi bị ốm suốt một tuần, anh ấy vẫn cảm thấy hơi yếu." },
+            { id: 560, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🌙", en: "Night / Knight", phonetic: "/naɪt/", vi: "Ban đêm / Hiệp sĩ (Đồng âm)", exEn: "The brave knight rode his horse through the dark night.", exVi: "Chàng hiệp sĩ dũng cảm cưỡi ngựa xuyên qua màn đêm tối." },
+            { id: 561, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🌬️", en: "Blew / Blue", phonetic: "/bluː/", vi: "Đã thổi / Màu xanh dương (Đồng âm)", exEn: "A cool breeze blew across the deep blue ocean.", exVi: "Một làn gió mát thổi qua đại dương xanh thẳm." },
+            { id: 562, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🛒", en: "Buy / By / Bye", phonetic: "/baɪ/", vi: "Mua / Bởi, bên cạnh / Tạm biệt (Đồng âm)", exEn: "I said bye to my friend by the door before going to buy groceries.", exVi: "Tôi chào tạm biệt bạn ở cạnh cửa trước khi đi mua đồ tạp hóa." },
+            { id: 563, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "👀", en: "Eye / I", phonetic: "/aɪ/", vi: "Con mắt / Tôi (Đồng âm)", exEn: "I got a tiny speck of dust in my left eye.", exVi: "Tôi bị một hạt bụi nhỏ bay vào mắt trái." },
+            { id: 564, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🍐", en: "Pear / Pair", phonetic: "/peər/", vi: "Quả lê / Một đôi, một cặp (Đồng âm)", exEn: "He ate a sweet pear while trying on a new pair of shoes.", exVi: "Anh ấy ăn một quả lê ngọt trong lúc thử một đôi giày mới." },
+            { id: 565, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🐻", en: "Bear / Bare", phonetic: "/beər/", vi: "Con gấu, chịu đựng / Trần trụi (Đồng âm)", exEn: "A brown bear walked across the bare winter forest.", exVi: "Một con gấu nâu bước ngang qua khu rừng mùa đông trơ trụi lá." },
+            { id: 566, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "⏳", en: "Hour / Our", phonetic: "/ˈaʊ.ər/", vi: "Một giờ đồng hồ / Của chúng ta (Đồng âm)", exEn: "Our English class will start in exactly one hour.", exVi: "Lớp học tiếng Anh của chúng ta sẽ bắt đầu trong đúng một giờ nữa." },
+            { id: 567, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🧠", en: "Know / No", phonetic: "/nəʊ/", vi: "Biết / Không (Đồng âm)", exEn: "I know there is no shortcut to mastering a language.", exVi: "Tôi biết rằng không có con đường tắt nào để thành thạo một ngôn ngữ." },
+            { id: 568, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "📮", en: "Mail / Male", phonetic: "/meɪl/", vi: "Thư từ, bưu phẩm / Nam giới, giống đực (Đồng âm)", exEn: "The male postman delivered an important mail this morning.", exVi: "Anh nhân viên bưu tá đã giao một lá thư quan trọng sáng nay." },
+            { id: 569, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "☮️", en: "Peace / Piece", phonetic: "/piːs/", vi: "Hòa bình, yên bình / Một mẩu, một miếng (Đồng âm)", exEn: "Enjoying a piece of cake in silence brings me peace.", exVi: "Thưởng thức một miếng bánh ngọt trong yên tĩnh mang lại cho tôi sự bình yên." },
+            { id: 570, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "⛵", en: "Sail / Sale", phonetic: "/seɪl/", vi: "Chèo thuyền buồm / Đợt giảm giá (Đồng âm)", exEn: "They bought a small boat on sale to sail around the bay.", exVi: "Họ đã mua một chiếc thuyền nhỏ đang giảm giá để dong buồm quanh vịnh." },
+            { id: 571, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "📖", en: "Tale / Tail", phonetic: "/teɪl/", vi: "Câu chuyện kể / Cái đuôi (Đồng âm)", exEn: "My grandfather told a funny tale about a fox with a long tail.", exVi: "Ông nội tôi kể một câu chuyện vui về chú cáo có cái đuôi dài." },
+            { id: 572, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "⚖️", en: "Wait / Weight", phonetic: "/weɪt/", vi: "Chờ đợi / Cân nặng, trọng lượng (Đồng âm)", exEn: "Please wait a moment while I check the weight of your luggage.", exVi: "Vui lòng đợi một lát trong khi tôi kiểm tra trọng lượng hành lý của bạn." },
+            { id: 573, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🌤️", en: "Weather / Whether", phonetic: "/ˈweð.ər/", vi: "Thời tiết / Liệu rằng, dù cho (Đồng âm)", exEn: "We will go camping tomorrow whether the weather is sunny or cloudy.", exVi: "Chúng tôi sẽ đi cắm trại vào ngày mai bất kể thời tiết nắng hay nhiều mây." },
+            { id: 574, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🪵", en: "Wood / Would", phonetic: "/wʊd/", vi: "Gỗ / Sẽ, muốn (trợ động từ) (Đồng âm)", exEn: "Would you help me carry this bundle of dry wood?", exVi: "Bạn có thể giúp tôi mang bó củi khô này không?" },
+            { id: 575, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🏆", en: "Won / One", phonetic: "/wʌn/", vi: "Đã chiến thắng / Số một (Đồng âm)", exEn: "Our school team won first place by just one point.", exVi: "Đội tuyển trường chúng tôi đã giành giải nhất chỉ với cách biệt một điểm." },
+            { id: 576, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🦌", en: "Deer / Dear", phonetic: "/dɪər/", vi: "Con hươu, nai / Thân mến, đắt đỏ (Đồng âm)", exEn: "Look, my dear friend, there is a wild deer near the stream!", exVi: "Nhìn kìa bạn thân mến của tôi, có một chú hươu rừng ở gần con suối!" },
+            { id: 577, topic: "homophones", topicName: "Các cặp từ đồng âm", icon: "🛑", en: "Brake / Break", phonetic: "/breɪk/", vi: "Phanh xe / Làm vỡ, giờ nghỉ giải lao (Đồng âm)", exEn: "Press the brake pedal gently so you don't break the fragile glasses inside.", exVi: "Hãy đạp chân phanh nhẹ nhàng để không làm vỡ những chiếc ly thủy tinh dễ vỡ bên trong." },
 
             // 21. Câu đố vui Tiếng Anh (English Riddles - id: 430 -> 469)
             { id: 430, topic: "riddles_topic", topicName: "Câu đố vui Tiếng Anh", icon: "🕰️", en: "A clock", phonetic: "/ə klɒk/", vi: "Chiếc đồng hồ (Đố vui)", exEn: "What has hands and a face, but cannot hold anything or smile?", exVi: "Cái gì có kim (tay) và có mặt, nhưng không thể cầm nắm hay mỉm cười?" },
