@@ -63,29 +63,6 @@
         .letter-tile:active {
             transform: scale(0.92);
         }
-    
-        .cw-cell {
-            width: 34px;
-            height: 34px;
-            text-align: center;
-            text-transform: uppercase;
-            font-weight: 800;
-            font-size: 16px;
-            border-radius: 6px;
-            transition: all 0.15s ease;
-        }
-        @media (min-width: 640px) {
-            .cw-cell {
-                width: 40px;
-                height: 40px;
-                font-size: 18px;
-            }
-        }
-        .cw-cell:focus {
-            outline: none;
-            box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.5);
-            background-color: #eff6ff;
-        }
     </style>
 </head>
 <body class="pb-12">
@@ -120,12 +97,13 @@
                     <i class="fa-solid fa-book-open"></i> Kho Từ & Ngữ
                 </button>
                 <button onclick="switchTab('exercises')" id="tab-exercises" class="flex-1 lg:flex-none px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 flex items-center justify-center gap-1.5 whitespace-nowrap">
-                    <i class="fa-solid fa-gamepad"></i> Các Dạng Bài Tập
+                    <i class="fa-solid fa-gamepad"></i> 6 Dạng Bài Tập
                 </button>
-                <button onclick="switchTab('guide')" id="tab-guide" class="flex-1 lg:flex-none px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 flex items-center justify-center gap-1.5 whitespace-nowrap">
-                    <i class="fa-solid fa-circle-question"></i> Hướng Dẫn
+                <button onclick="switchTab('fill')" id="tab-fill" class="flex-1 lg:flex-none px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 flex items-center justify-center gap-1.5 whitespace-nowrap">
+                    <i class="fa-solid fa-pen-to-square"></i> Điền Từ
                 </button>
-            </nav>
+                               
+ </nav>
 
             <!-- Desktop Score Badge -->
             <div class="hidden lg:flex items-center gap-2 bg-amber-50 border border-amber-200 px-4 py-2 rounded-full shadow-inner">
@@ -200,7 +178,7 @@
         </section>
 
         <!-- ========================================== -->
-        <!-- SECTION 2: CÁC DẠNG BÀI TẬP ĐA DẠNG          -->
+        <!-- SECTION 2: 6 DẠNG BÀI TẬP ĐA DẠNG          -->
         <!-- ========================================== -->
         <section id="section-exercises" class="hidden max-w-3xl mx-auto space-y-5">
             
@@ -233,26 +211,6 @@
                     <button onclick="selectExerciseMode('vi_to_en_sent')" id="ex-btn-vi_to_en_sent" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
                         <span class="w-7 h-7 rounded-lg bg-rose-100 text-rose-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-comments"></i></span>
                         <span>6. Dịch câu: Việt → Anh</span>
-                    </button>
-                    <button onclick="selectExerciseMode('riddles_quiz')" id="ex-btn-riddles_quiz" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-amber-100 text-amber-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-brain"></i></span>
-                        <span>7. Câu đố vui Tiếng Anh (Riddles)</span>
-                    </button>
-                    <button onclick="selectExerciseMode('listen_word')" id="ex-btn-listen_word" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-cyan-100 text-cyan-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-ear-listen"></i></span>
-                        <span>8. Nghe và chọn từ đúng</span>
-                    </button>
-                    <button onclick="selectExerciseMode('listen_passage')" id="ex-btn-listen_passage" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-teal-100 text-teal-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-headphones"></i></span>
-                        <span>9. Nghe đoạn văn & chọn câu đúng</span>
-                    </button>
-                    <button onclick="selectExerciseMode('crossword')" id="ex-btn-crossword" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-violet-100 text-violet-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-table-cells"></i></span>
-                        <span>10. Giải Ô Chữ Tiếng Anh (Crossword)</span>
-                    </button>
-                    <button onclick="selectExerciseMode('fill_in_ex')" id="ex-btn-fill_in_ex" class="ex-mode-btn p-2.5 rounded-xl text-xs font-bold border-2 border-slate-200 bg-white text-slate-700 hover:bg-slate-50 flex items-center gap-2 text-left transition">
-                        <span class="w-7 h-7 rounded-lg bg-fuchsia-100 text-fuchsia-700 flex items-center justify-center shrink-0"><i class="fa-solid fa-pen-to-square"></i></span>
-                        <span>11. Điền từ vào chỗ trống</span>
                     </button>
                 </div>
             </div>
@@ -347,78 +305,6 @@
                 <button id="fill-next-btn" onclick="generateFillQuestion()" class="hidden w-full py-3.5 bg-gradient-to-r from-purple-600 to-indigo-600 hover:from-purple-700 hover:to-indigo-700 text-white font-bold rounded-xl shadow-md transition flex items-center justify-center gap-2">
                     Câu Tiếp Theo <i class="fa-solid fa-arrow-right"></i>
                 </button>
-            </div>
-        </section>
-
-    
-        <!-- ========================================== -->
-        <!-- SECTION 4: HƯỚNG DẪN SỬ DỤNG               -->
-        <!-- ========================================== -->
-        <section id="section-guide" class="hidden max-w-4xl mx-auto space-y-5">
-            <div class="bg-white rounded-3xl p-6 sm:p-8 shadow-lg border border-indigo-50 space-y-6">
-                <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 pb-4 border-b border-slate-100">
-                    <div>
-                        <h2 class="text-2xl sm:text-3xl font-extrabold text-slate-800 flex items-center gap-2">
-                            <i class="fa-solid fa-compass text-blue-600"></i> Hướng Dẫn Sử Dụng Ứng Dụng
-                        </h2>
-                        <p class="text-sm sm:text-base text-slate-500 mt-1">
-                            Tổng hợp cách học từ vựng, nghe đọc đa giọng, luyện phát âm qua micro và làm bài tập hiệu quả.
-                        </p>
-                    </div>
-                    <button onclick="switchTab('vocab')" class="px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white text-sm sm:text-base font-bold rounded-xl shadow transition flex items-center gap-2 self-start sm:self-auto">
-                        <i class="fa-solid fa-book-open"></i> Vào Kho Từ & Ngữ
-                    </button>
-                </div>
-
-                <!-- 1. Thanh điều khiển âm thanh -->
-                <div class="p-4 sm:p-5 rounded-2xl bg-blue-50/70 border border-blue-100 space-y-2.5">
-                    <h3 class="text-base sm:text-lg font-extrabold text-blue-900 flex items-center gap-2">
-                        <span class="w-6 h-6 rounded-lg bg-blue-600 text-white text-xs flex items-center justify-center">1</span>
-                        Tùy Chỉnh Giọng Đọc & Tốc Độ Máy
-                    </h3>
-                    <ul class="text-sm sm:text-base text-slate-700 space-y-1.5 list-disc pl-5 leading-relaxed">
-                        <li><strong>Giọng đọc thế giới:</strong> Chọn giọng tiếng Anh (Mỹ, Anh, Úc, Ấn Độ...) hoặc giọng đọc mặc định của trình duyệt/thiết bị. Nếu danh sách đang tải, hãy đợi 1–2 giây hoặc bấm nút nghe một từ để kích hoạt.</li>
-                        <li><strong>Tốc độ Máy:</strong> Kéo thanh trượt từ chậm đến nhanh để luyện nghe phù hợp với trình độ hiện tại.</li>
-                    </ul>
-                </div>
-
-                <!-- 2. Kho Từ & Ngữ -->
-                <div class="p-4 sm:p-5 rounded-2xl bg-indigo-50/70 border border-indigo-100 space-y-2.5">
-                    <h3 class="text-base sm:text-lg font-extrabold text-indigo-900 flex items-center gap-2">
-                        <span class="w-6 h-6 rounded-lg bg-indigo-600 text-white text-xs flex items-center justify-center">2</span>
-                        Học & Luyện Phát Âm Trong "Kho Từ & Ngữ"
-                    </h3>
-                    <ul class="text-sm sm:text-base text-slate-700 space-y-1.5 list-disc pl-5 leading-relaxed">
-                        <li><strong>Lọc & Tìm kiếm:</strong> Chọn từng chủ đề hoặc nhập từ/nghĩa tiếng Việt/câu ví dụ vào ô tìm kiếm để tìm nhanh mục cần học.</li>
-                        <li><strong>Nghe Đọc:</strong> Bấm nút <strong>Nghe Đọc</strong> trên từng thẻ để nghe phát âm chuẩn theo giọng và tốc độ đã chọn.</li>
-                        <li><strong>Luyện Đọc (Micro):</strong> Bấm nút <strong>Luyện Đọc</strong> để mở cửa sổ tập nói. Bấm nút micro, đọc to rõ ràng từ hoặc câu mẫu, sau đó xem kết quả nhận diện và điểm/nhận xét phát âm.</li>
-                    </ul>
-                </div>
-
-                <!-- 3. Các Dạng Bài Tập -->
-                <div class="p-4 sm:p-5 rounded-2xl bg-emerald-50/70 border border-emerald-100 space-y-2.5">
-                    <h3 class="text-base sm:text-lg font-extrabold text-emerald-900 flex items-center gap-2">
-                        <span class="w-6 h-6 rounded-lg bg-emerald-600 text-white text-xs flex items-center justify-center">3</span>
-                        Luyện Tập Với "Các Dạng Bài Tập"
-                    </h3>
-                    <ul class="text-sm sm:text-base text-slate-700 space-y-1.5 list-disc pl-5 leading-relaxed">
-                        <li><strong>Chọn dạng bài:</strong> Tại tab <strong>Các Dạng Bài Tập</strong>, bấm vào từng chế độ để luyện xếp chữ cái, dịch từ/câu Anh–Việt và Việt–Anh, tìm từ đồng nghĩa/trái nghĩa, nghe từ/đoạn văn, giải câu đố, giải ô chữ hoặc điền từ có gợi ý chữ cái.</li>
-                        <li><strong>Tab Điền Từ:</strong> Tập trung luyện điền từ vào chỗ trống dựa trên ngữ cảnh và gợi ý nghĩa.</li>
-                        <li><strong>Tích lũy điểm số:</strong> Mỗi câu trả lời đúng sẽ cộng điểm và cập nhật trực tiếp ở huy hiệu điểm trên thanh đầu trang.</li>
-                    </ul>
-                </div>
-
-                <!-- 4. Mẹo & Khắc phục sự cố -->
-                <div class="p-4 sm:p-5 rounded-2xl bg-amber-50/80 border border-amber-200 space-y-2.5">
-                    <h3 class="text-base sm:text-lg font-extrabold text-amber-900 flex items-center gap-2">
-                        <span class="w-6 h-6 rounded-lg bg-amber-500 text-white text-xs flex items-center justify-center">4</span>
-                        Mẹo Sử Dụng Mượt Trên Máy Tính & Điện Thoại
-                    </h3>
-                    <ul class="text-sm sm:text-base text-slate-700 space-y-1.5 list-disc pl-5 leading-relaxed">
-                        
-                        <li><strong>Âm thanh & Hiển thị:</strong> Nếu đang điện thoại di động, hãy bật âm lượng thiết bị và xoay ngang màn hình khi làm bài tập ô chữ hoặc xếp chữ để thao tác thoải mái hơn.</li>
-                    </ul>
-                </div>
             </div>
         </section>
 
@@ -670,70 +556,70 @@
             { id: 171, topic: "phrasal_verbs", topicName: "Cụm động từ (Phrasal Verbs)", icon: "🤝", en: "Get along with", phonetic: "/ɡet əˈlɒŋ wɪð/", vi: "Hòa thuận với ai đó", exEn: "She gets along well with all of her classmates.", exVi: "Cô ấy rất hòa thuận với tất cả bạn cùng lớp." },
             { id: 172, topic: "phrasal_verbs", topicName: "Cụm động từ (Phrasal Verbs)", icon: "📅", en: "Put off", phonetic: "/pʊt ɒf/", vi: "Trì hoãn, dời lại", exEn: "They decided to put off the outdoor picnic due to rain.", exVi: "Họ quyết định dời buổi dã ngoại ngoài trời lại vì trời mưa." },
 
-            // 17. Thành ngữ thông dụng (Common Idioms )
-            { id: 101, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🍰", en: "A piece of cake", phonetic: "/ə piːs əv keɪk/", vi: "Dễ như ăn bánh (rất dễ dàng)", exEn: "The English test today was a piece of cake for me.", exVi: "Bài kiểm tra tiếng Anh hôm nay dễ như ăn bánh đối với tôi." },
-            { id: 102, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🌧️", en: "Under the weather", phonetic: "/ˈʌn.dər ðə ˈweð.ər/", vi: "Cảm thấy không khỏe, hơi ốm", exEn: "I am feeling a bit under the weather today.", exVi: "Hôm nay tôi cảm thấy trong người hơi không khỏe." },
-            { id: 103, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🍀", en: "Break a leg", phonetic: "/breɪk ə leɡ/", vi: "Chúc may mắn nhé!", exEn: "You will do great in the interview, break a leg!", exVi: "Bạn sẽ làm tốt trong buổi phỏng vấn thôi, chúc may mắn nhé!" },
-            { id: 104, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "💎", en: "Cost an arm and a leg", phonetic: "/kɒst ən ɑːm ænd ə leɡ/", vi: "Đắt cắt cổ, cực kỳ đắt đỏ", exEn: "That luxury sports car must cost an arm and a leg.", exVi: "Chiếc xe thể thao hạng sang đó chắc hẳn đắt cắt cổ." },
-            { id: 105, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🌙", en: "Once in a blue moon", phonetic: "/wʌns ɪn ə bluː muːn/", vi: "Rất hiếm khi xảy ra", exEn: "My busy brother only visits us once in a blue moon.", exVi: "Anh trai bận rộn của tôi rất hiếm khi ghé thăm chúng tôi." },
-            { id: 173, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😴", en: "Hit the sack", phonetic: "/hɪt ðə sæk/", vi: "Đi ngủ thôi", exEn: "I am exhausted after a long day, time to hit the sack.", exVi: "Tôi kiệt sức sau một ngày dài rồi, đến giờ đi ngủ thôi." },
-            { id: 174, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🎯", en: "Hit the nail on the head", phonetic: "/hɪt ðə neɪl ɒn ðə hed/", vi: "Nói trúng phóc vấn đề", exEn: "You hit the nail on the head with your analysis.", exVi: "Bạn đã nói trúng phóc vấn đề qua phần phân tích của mình." },
-            { id: 175, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🤐", en: "Spill the beans", phonetic: "/spɪl ðə biːnz/", vi: "Tiết lộ bí mật", exEn: "Please do not spill the beans about the surprise party!", exVi: "Làm ơn đừng tiết lộ bí mật về bữa tiệc bất ngờ nhé!" },
-            { id: 176, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "💪", en: "Bite the bullet", phonetic: "/baɪt ðə ˈbʊl.ɪt/", vi: "Cắn răng chịu đựng / Dũng cảm đối mặt", exEn: "I hate going to the dentist, so I just have to bite the bullet.", exVi: "Tôi ghét đi khám răng nên đành phải dũng cảm đối mặt thôi." },
-// Bổ sung cụm từ & thành ngữ thông dụng từ yêu cầu của người dùng
-            { id: 500, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🏭", en: "In the factory", phonetic: "/ɪn ðə ˈfæk.tər.i/", vi: "Trong nhà máy", exEn: "My brother works in a factory near the city.", exVi: "Anh trai tôi làm việc trong một nhà máy gần thành phố." },
-            { id: 501, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🖥️", en: "On the computer screen", phonetic: "/ɒn ðə kəmˈpjuː.tər skriːn/", vi: "Trên màn hình máy tính", exEn: "Something weird just popped up on my computer screen.", exVi: "Có thứ gì đó lạ lắm vừa hiện lên trên màn hình máy tính của tôi." },
-            { id: 502, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "✉️", en: "In the letter", phonetic: "/ɪn ðə ˈlet.ər/", vi: "Trong lá thư", exEn: "She didn't mention the money in the letter.", exVi: "Cô ấy không nhắc gì đến chuyện tiền bạc trong lá thư cả." },
-            { id: 503, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "📄", en: "On the page", phonetic: "/ɒn ðə peɪdʒ/", vi: "Trên trang giấy", exEn: "Look at the picture on the page on your left.", exVi: "Hãy nhìn bức ảnh trên trang giấy bên trái bạn." },
-            { id: 504, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🪑", en: "In the corner", phonetic: "/ɪn ðə ˈkɔː.nər/", vi: "Trong góc (phòng)", exEn: "Put that old chair in the corner of the room.", exVi: "Đặt cái ghế cũ đó vào góc phòng đi." },
-            { id: 505, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🛣️", en: "At the corner", phonetic: "/æt ðə ˈkɔː.nər/", vi: "Ở góc đường", exEn: "Let's meet at the corner of Le Loi Street.", exVi: "Mình gặp nhau ở góc đường Lê Lợi nhé." },
-            { id: 506, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🏜️", en: "In the middle of nowhere", phonetic: "/ɪn ðə ˈmɪd.əl əv ˈnəʊ.weər/", vi: "Giữa nơi khỉ ho cò gáy, hẻo lánh", exEn: "Our car broke down in the middle of nowhere.", exVi: "Xe của chúng tôi bị hỏng giữa nơi khỉ ho cò gáy." },
-            { id: 507, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🚪", en: "Behind closed doors", phonetic: "/bɪˈhaɪnd kləʊzd dɔːz/", vi: "Bí mật, sau cánh cửa đóng kín", exEn: "They made that decision behind closed doors.", exVi: "Họ đã đưa ra quyết định đó một cách bí mật / sau cánh cửa đóng kín." },
-            { id: 508, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "✈️", en: "On a plane", phonetic: "/ɒn ə pleɪn/", vi: "Trên máy bay", exEn: "I can never sleep on a plane.", exVi: "Tôi chẳng bao giờ ngủ được trên máy bay cả." },
-            { id: 509, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🚆", en: "On the train", phonetic: "/ɒn ðə treɪn/", vi: "Trên tàu hỏa", exEn: "I'm on the train right now, I'll call you later.", exVi: "Tôi đang ở trên tàu hỏa rồi, tôi sẽ gọi lại cho bạn sau nhé." },
-            { id: 510, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "⛵", en: "On a boat / ship", phonetic: "/ɒn ə bəʊt/", vi: "Trên thuyền / tàu thủy", exEn: "Do you ever get sick on a boat?", exVi: "Bạn có bao giờ bị say sóng khi đi trên thuyền không?" },
-            { id: 511, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🚢", en: "On deck", phonetic: "/ɒn dek/", vi: "Trên boong tàu", exEn: "Let's go up on deck to get some fresh air.", exVi: "Lên boong tàu hít thở không khí trong lành chút đi." },
-            { id: 512, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🚌", en: "On the bus", phonetic: "/ɒn ðə bʌs/", vi: "Trên xe buýt", exEn: "I left my umbrella on the bus this morning.", exVi: "Sáng nay tôi để quên ô trên xe buýt mất rồi." },
-            { id: 513, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🚕", en: "In the car / taxi", phonetic: "/ɪn ðə kɑːr/", vi: "Trong xe ô tô / taxi", exEn: "Get in the car, we're going to be late!", exVi: "Lên xe ô tô mau đi, chúng ta sắp trễ rồi!" },
-            { id: 514, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🌕", en: "In the moonlight", phonetic: "/ɪn ðə ˈmuːn.laɪt/", vi: "Dưới ánh trăng", exEn: "The ocean looks so peaceful in the moonlight.", exVi: "Biển trông thật yên bình dưới ánh trăng." },
-            { id: 515, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🌧️", en: "In the rain", phonetic: "/ɪn ðə reɪn/", vi: "Dưới mưa", exEn: "Don't walk in the rain without a raincoat.", exVi: "Đừng đi bộ dưới mưa mà không mặc áo mưa nhé." },
-            { id: 516, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "☀️", en: "In the sun", phonetic: "/ɪn ðə sʌn/", vi: "Dưới nắng", exEn: "You shouldn't sit in the sun for too long.", exVi: "Bạn không nên ngồi dưới nắng quá lâu đâu." },
-            { id: 517, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🌑", en: "In the dark", phonetic: "/ɪn ðə dɑːk/", vi: "Trong bóng tối", exEn: "Are you afraid of being in the dark?", exVi: "Bạn có sợ ở trong bóng tối không?" },
-            { id: 518, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "⭐", en: "Under the stars", phonetic: "/ˈʌn.dər ðə stɑːz/", vi: "Dưới bầu trời đầy sao", exEn: "We spent the whole night talking under the stars.", exVi: "Chúng tôi đã dành cả đêm để trò chuyện dưới bầu trời đầy sao." },
-            { id: 519, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "💨", en: "In the wind", phonetic: "/ɪn ðə wɪnd/", vi: "Trong gió", exEn: "Her hair was blowing in the wind.", exVi: "Tóc cô ấy bay phấp phới trong gió." },
-            { id: 520, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😔", en: "In regret", phonetic: "/ɪn rɪˈɡret/", vi: "Trong sự hối tiếc", exEn: "He spent his whole life living in regret.", exVi: "Ông ấy đã dành cả đời để sống trong sự hối tiếc." },
-            { id: 521, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😣", en: "In pain", phonetic: "/ɪn peɪn/", vi: "Đang đau đớn", exEn: "Call the doctor if you are still in pain.", exVi: "Hãy gọi bác sĩ nếu bạn vẫn còn thấy đau đớn." },
-            { id: 522, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😭", en: "In tears", phonetic: "/ɪn tɪəz/", vi: "Đang khóc nức nở, nước mắt giàn giụa", exEn: "Why was she in tears when she left the room?", exVi: "Tại sao cô ấy lại khóc nức nở khi rời khỏi phòng vậy?" },
-            { id: 523, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "❤️", en: "In love", phonetic: "/ɪn lʌv/", vi: "Đang yêu", exEn: "They are clearly head over heels in love.", exVi: "Rõ ràng là họ đang yêu nhau say đắm." },
-            { id: 524, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😲", en: "In shock", phonetic: "/ɪn ʃɒk/", vi: "Đang bàng hoàng, sốc", exEn: "Everyone was in shock after hearing the news.", exVi: "Mọi người đều bàng hoàng sau khi nghe tin đó." },
-            { id: 525, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "❓", en: "In doubt", phonetic: "/ɪn daʊt/", vi: "Nghi ngờ, không chắc chắn", exEn: "When in doubt, just ask for help.", exVi: "Khi cảm thấy nghi ngờ/không chắc chắn, cứ việc nhờ giúp đỡ." },
-            { id: 526, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "⏱️", en: "Under pressure", phonetic: "/ˈʌn.dər ˈpreʃ.ər/", vi: "Dưới áp lực", exEn: "I work really well under pressure.", exVi: "Tôi làm việc rất tốt khi chịu áp lực." },
-            { id: 527, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🕊️", en: "At peace", phonetic: "/æt piːs/", vi: "Thanh thản, bình yên", exEn: "I finally feel at peace with my decision.", exVi: "Cuối cùng tôi cũng cảm thấy thanh thản với quyết định của mình." },
-            { id: 528, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🚨", en: "In danger", phonetic: "/ɪn ˈdeɪn.dʒər/", vi: "Trong tình thế nguy hiểm", exEn: "Drive carefully, you're putting us all in danger.", exVi: "Lái xe cẩn thận đi, bạn đang đặt tất cả chúng ta vào tình thế nguy hiểm đấy." },
-            { id: 529, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😰", en: "In trouble", phonetic: "/ɪn ˈtrʌb.əl/", vi: "Gặp rắc rối", exEn: "If Mom finds out about this, we're in big trouble.", exVi: "Nếu mẹ phát hiện ra chuyện này, chúng ta gặp rắc rối to đấy." },
-            { id: 530, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🛡️", en: "On duty", phonetic: "/ɒn ˈdʒuː.ti/", vi: "Đang làm nhiệm vụ, trong ca trực", exEn: "Sorry, I can't chat right now, I'm on duty.", exVi: "Xin lỗi, giờ tôi không nói chuyện được, tôi đang trong ca trực." },
-            { id: 531, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "✊", en: "On strike", phonetic: "/ɒn straɪk/", vi: "Đình công", exEn: "The factory workers went on strike for higher pay.", exVi: "Công nhân nhà máy đã đình công để đòi tăng lương." },
-            { id: 532, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "📆", en: "In advance", phonetic: "/ɪn ədˈvɑːns/", vi: "Trước (đặt trước, báo trước)", exEn: "You need to book the tickets in advance.", exVi: "Bạn cần phải đặt vé trước." },
-            { id: 533, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🙈", en: "By accident", phonetic: "/baɪ ˈæk.sɪ.dənt/", vi: "Vô tình, lỡ tay", exEn: "I deleted the file by accident.", exVi: "Tôi lỡ tay xóa nhầm tệp tin mất rồi." },
-            { id: 534, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🏃", en: "On my way", phonetic: "/ɒn maɪ weɪ/", vi: "Đang trên đường tới rồi", exEn: "Give me 5 minutes, I'm on my way!", exVi: "Cho tao 5 phút, tao đang trên đường tới rồi!" },
-            { id: 535, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "⚡", en: "In a hurry", phonetic: "/ɪn ə ˈhʌr.i/", vi: "Đang vội", exEn: "Sorry, I'm in a hurry!", exVi: "Xin lỗi, tôi đang vội!" },
-            { id: 536, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🛑", en: "Out of order", phonetic: "/aʊt əv ˈɔː.dər/", vi: "Bị hỏng rồi (dùng cho máy móc, thang máy)", exEn: "The elevator is out of order.", exVi: "Thang máy bị hỏng rồi." },
-            { id: 537, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😏", en: "On purpose", phonetic: "/ɒn ˈpɜː.pəs/", vi: "Cố tình (trái nghĩa với by accident)", exEn: "He did it on purpose!", exVi: "Anh ta cố tình làm thế đấy!" },
-            { id: 538, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🧋", en: "In the mood for [something]", phonetic: "/ɪn ðə muːd fər/", vi: "Đang có hứng / thèm (ăn, xem, làm gì đó)", exEn: "I'm really in the mood for some bubble tea right now.", exVi: "Tự nhiên giờ tao thèm trà sữa ghê." },
-            { id: 539, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🎁", en: "On the house", phonetic: "/ɒn ðə haʊs/", vi: "Miễn phí (do quán mời)", exEn: "The owner knows me, so these drinks are on the house!", exVi: "Chủ quán quen tao, nên mấy ly này được miễn phí đấy!" },
-            { id: 540, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "⏰", en: "At the last minute", phonetic: "/æt ðə lɑːst ˈmɪn.ɪt/", vi: "Vào phút chót", exEn: "Ugh, he canceled our trip at the last minute.", exVi: "Chán ghê, nó hủy chuyến đi của bọn mình vào phút chót." },
-            { id: 541, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "💑", en: "In a relationship / Single", phonetic: "/ɪn ə rɪˈleɪ.ʃən.ʃɪp/", vi: "Đang hẹn hò / Đang độc thân", exEn: "Are you guys in a relationship or just friends?", exVi: "Hai đứa mày đang hẹn hò hay chỉ là bạn thôi đấy?" },
-            { id: 542, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😍", en: "Head over heels in love", phonetic: "/hed ˈəʊ.vər hiːlz ɪn lʌv/", vi: "Yêu say đắm, mê mệt", exEn: "Look at him, he's head over heels in love with her.", exVi: "Nhìn nó kìa, nó mê cô ấy như điếu đổ rồi." },
-            { id: 543, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🤝", en: "On good terms (with someone)", phonetic: "/ɒn ɡʊd tɜːmz/", vi: "Giữ mối quan hệ tốt đẹp với ai", exEn: "I'm still on good terms with my ex.", exVi: "Tao vẫn giữ mối quan hệ tốt với người yêu cũ." },
-            { id: 544, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🗣️", en: "Behind someone's back", phonetic: "/bɪˈhaɪnd ˈsʌm.wʌnz bæk/", vi: "Sau lưng ai đó (nói xấu, làm gì lén lút)", exEn: "Real friends don't talk trash behind your back.", exVi: "Bạn bè thật sự thì không bao giờ nói xấu sau lưng mày đâu." },
-            { id: 545, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😠", en: "In a bad mood / In a good mood", phonetic: "/ɪn ə bæd muːd/", vi: "Đang bực bội (tâm trạng tệ) / Đang vui vẻ", exEn: "Don't talk to her right now, she's in a bad mood.", exVi: "Đừng nói chuyện với nó lúc này, nó đang bực mình đấy." },
-            { id: 546, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "☁️", en: "On cloud nine", phonetic: "/ɒn klaʊd naɪn/", vi: "Vui sướng như trên chín tầng mây", exEn: "She's been on cloud nine since she passed the exam.", exVi: "Nó vui như trên mây từ lúc thi đậu tới giờ." },
-            { id: 547, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😶", en: "At a loss for words", phonetic: "/æt ə lɒs fər wɜːdz/", vi: "Cạn lời, không biết nói gì luôn", exEn: "When I saw what he did, I was completely at a loss for words.", exVi: "Lúc thấy những gì nó làm, tao cạn lời luôn." },
-            { id: 548, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "🎲", en: "By chance / By coincidence", phonetic: "/baɪ tʃɑːns/", vi: "Tình cờ, trùng hợp", exEn: "Guess what? I bumped into my old crush by chance at the mall!", exVi: "Đoán xem? Tao tình cờ đụng mặt crush cũ ở trung tâm thương mại đấy!" },
-            { id: 549, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "💨", en: "In a rush / In a hurry", phonetic: "/ɪn ə rʌʃ/", vi: "Đang vội vàng", exEn: "Sorry, I can't talk long, I'm in a rush.", exVi: "Xin lỗi, tao không nói chuyện lâu được, tao đang vội." },
-            { id: 550, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "⚡", en: "Out of nowhere", phonetic: "/aʊt əv ˈnəʊ.weər/", vi: "Tự nhiên, từ đâu xuất hiện bất thình lình", exEn: "We were just chilling, and out of nowhere, it started pouring.", exVi: "Bọn tao đang ngồi chơi thì tự nhiên trời đổ mưa như trút nước." },
-            { id: 551, topic: "idioms", topicName: "Thành ngữ thông dụng", icon: "😲", en: "For real", phonetic: "/fər rɪəl/", vi: "Thật sự đấy à / Nghiêm túc đấy", exEn: "Wait, you won the lottery? Are you for real?", exVi: "Khoan, mày trúng số á? Thật không đấy?" },
-
+            
+           // 24. Cụm giới từ & Thành ngữ  (Prepositional Phrases & Idioms - id: 500 -> 553)
+            { id: 500, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🏭", en: "In the factory", phonetic: "/ɪn ðə ˈfæk.tər.i/", vi: "Ở trong nhà máy", exEn: "My brother works in a factory near the city.", exVi: "Anh trai tôi làm việc trong một nhà máy gần thành phố." },
+            { id: 501, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "💻", en: "On the computer screen", phonetic: "/ɒn ðə kəmˈpjuː.tər skriːn/", vi: "Trên màn hình máy tính", exEn: "Something weird just popped up on my computer screen.", exVi: "Có thứ gì đó lạ lắm vừa hiện lên trên màn hình máy tính của tôi." },
+            { id: 502, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "✉️", en: "In the letter", phonetic: "/ɪn ðə ˈlet.ər/", vi: "Trong lá thư", exEn: "She didn't mention the money in the letter.", exVi: "Cô ấy không nhắc gì đến chuyện tiền bạc trong lá thư cả." },
+            { id: 503, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "📄", en: "On the page", phonetic: "/ɒn ðə peɪdʒ/", vi: "Trên trang giấy", exEn: "Look at the picture on the page on your left.", exVi: "Hãy nhìn bức ảnh trên trang giấy bên trái bạn." },
+            { id: 504, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🪑", en: "In the corner", phonetic: "/ɪn ðə ˈkɔː.nər/", vi: "Ở trong góc (phòng/không gian kín)", exEn: "Put that old chair in the corner of the room.", exVi: "Đặt cái ghế cũ đó vào góc phòng đi." },
+            { id: 505, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "📍", en: "At the corner", phonetic: "/æt ðə ˈkɔː.nər/", vi: "Ở góc đường / ngã tư", exEn: "Let's meet at the corner of Le Loi Street.", exVi: "Mình gặp nhau ở góc đường Lê Lợi nhé." },
+            { id: 506, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🏜️", en: "In the middle of nowhere", phonetic: "/ɪn ðə ˈmɪd.əl əv ˈnəʊ.weər/", vi: "Giữa nơi khỉ ho cò gáy / Nơi hẻo lánh", exEn: "Our car broke down in the middle of nowhere.", exVi: "Xe của chúng tôi bị hỏng giữa nơi khỉ ho cò gáy." },
+            { id: 507, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🚪", en: "Behind closed doors", phonetic: "/bɪˈhaɪnd kləʊzd dɔːz/", vi: "Bí mật / Sau cánh cửa đóng kín", exEn: "They made that decision behind closed doors.", exVi: "Họ đã đưa ra quyết định đó một cách bí mật." },
+            { id: 508, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "✈️", en: "On a plane", phonetic: "/ɒn ə pleɪn/", vi: "Trên máy bay", exEn: "I can never sleep on a plane.", exVi: "Tôi chẳng bao giờ ngủ được trên máy bay cả." },
+            { id: 509, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🚆", en: "On the train", phonetic: "/ɒn ðə treɪn/", vi: "Trên tàu hỏa", exEn: "I'm on the train right now, I'll call you later.", exVi: "Tôi đang ở trên tàu hỏa rồi, tôi sẽ gọi lại cho bạn sau nhé." },
+            { id: 510, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "⛴️", en: "On a boat / ship", phonetic: "/ɒn ə bəʊt/", vi: "Trên thuyền / Trên tàu thủy", exEn: "Do you ever get sick on a boat?", exVi: "Bạn có bao giờ bị say sóng khi đi trên thuyền không?" },
+            { id: 511, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🚢", en: "On deck", phonetic: "/ɒn dek/", vi: "Trên boong tàu", exEn: "Let's go up on deck to get some fresh air.", exVi: "Lên boong tàu hít thở không khí trong lành chút đi." },
+            { id: 512, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🚌", en: "On the bus", phonetic: "/ɒn ðə bʌs/", vi: "Trên xe buýt", exEn: "I left my umbrella on the bus this morning.", exVi: "Sáng nay tôi để quên ô trên xe buýt mất rồi." },
+            { id: 513, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🚕", en: "In the car / taxi", phonetic: "/ɪn ðə kɑːr/", vi: "Trong xe ô tô / Trong xe taxi", exEn: "Get in the car, we're going to be late!", exVi: "Lên xe ô tô mau đi, chúng ta sắp trễ rồi!" },
+            { id: 514, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🌙", en: "In the moonlight", phonetic: "/ɪn ðə ˈmuːn.laɪt/", vi: "Dưới ánh trăng", exEn: "The ocean looks so peaceful in the moonlight.", exVi: "Biển trông thật yên bình dưới ánh trăng." },
+            { id: 515, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🌧️", en: "In the rain", phonetic: "/ɪn ðə reɪn/", vi: "Dưới trời mưa", exEn: "Don't walk in the rain without a raincoat.", exVi: "Đừng đi bộ dưới mưa mà không mặc áo mưa nhé." },
+            { id: 516, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "☀️", en: "In the sun", phonetic: "/ɪn ðə sʌn/", vi: "Dưới ánh nắng mặt trời", exEn: "You shouldn't sit in the sun for too long.", exVi: "Bạn không nên ngồi dưới nắng quá lâu đâu." },
+            { id: 517, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🌑", en: "In the dark", phonetic: "/ɪn ðə dɑːk/", vi: "Trong bóng tối", exEn: "Are you afraid of being in the dark?", exVi: "Bạn có sợ ở trong bóng tối không?" },
+            { id: 518, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "✨", en: "Under the stars", phonetic: "/ˈʌn.dər ðə stɑːz/", vi: "Dưới bầu trời đầy sao", exEn: "We spent the whole night talking under the stars.", exVi: "Chúng tôi đã dành cả đêm để trò chuyện dưới bầu trời đầy sao." },
+            { id: 519, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🍃", en: "In the wind", phonetic: "/ɪn ðə wɪnd/", vi: "Trong gió / Trước gió", exEn: "Her hair was blowing in the wind.", exVi: "Tóc cô ấy bay phấp phới trong gió." },
+            { id: 520, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "😔", en: "In regret", phonetic: "/ɪn rɪˈɡret/", vi: "Trong sự hối tiếc", exEn: "He spent his whole life living in regret.", exVi: "Ông ấy đã dành cả đời để sống trong sự hối tiếc." },
+            { id: 521, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🤕", en: "In pain", phonetic: "/ɪn peɪn/", vi: "Đang đau đớn", exEn: "Call the doctor if you are still in pain.", exVi: "Hãy gọi bác sĩ nếu bạn vẫn còn thấy đau đớn." },
+            { id: 522, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "😭", en: "In tears", phonetic: "/ɪn tɪəz/", vi: "Đang khóc nức nở / Đẫm lệ", exEn: "Why was she in tears when she left the room?", exVi: "Tại sao cô ấy lại khóc nức nở khi rời khỏi phòng vậy?" },
+            { id: 523, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "❤️", en: "In love", phonetic: "/ɪn lʌv/", vi: "Đang yêu", exEn: "They are clearly head over heels in love.", exVi: "Rõ ràng là họ đang yêu nhau say đắm." },
+            { id: 524, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "😱", en: "In shock", phonetic: "/ɪn ʃɒk/", vi: "Đang bàng hoàng / Sốc", exEn: "Everyone was in shock after hearing the news.", exVi: "Mọi người đều bàng hoàng sau khi nghe tin đó." },
+            { id: 525, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🤔", en: "In doubt", phonetic: "/ɪn daʊt/", vi: "Đang nghi ngờ / Không chắc chắn", exEn: "When in doubt, just ask for help.", exVi: "Khi cảm thấy không chắc chắn, cứ việc nhờ giúp đỡ." },
+            { id: 526, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "⏱️", en: "Under pressure", phonetic: "/ˈʌn.dər ˈpreʃ.ər/", vi: "Chịu áp lực", exEn: "I work really well under pressure.", exVi: "Tôi làm việc rất tốt khi chịu áp lực." },
+            { id: 527, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🕊️", en: "At peace", phonetic: "/æt piːs/", vi: "Thanh thản / Bình yên", exEn: "I finally feel at peace with my decision.", exVi: "Cuối cùng tôi cũng cảm thấy thanh thản với quyết định của mình." },
+            { id: 528, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "⚠️", en: "In danger", phonetic: "/ɪn ˈdeɪn.dʒər/", vi: "Gặp nguy hiểm", exEn: "Drive carefully, you're putting us all in danger.", exVi: "Lái xe cẩn thận đi, bạn đang đặt tất cả chúng ta vào tình thế nguy hiểm đấy." },
+            { id: 529, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🚨", en: "In trouble", phonetic: "/ɪn ˈtrʌb.əl/", vi: "Gặp rắc rối", exEn: "If Mom finds out about this, we're in big trouble.", exVi: "Nếu mẹ phát hiện ra chuyện này, chúng ta gặp rắc rối to đấy." },
+            { id: 530, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "👮", en: "On duty", phonetic: "/ɒn ˈdjuː.ti/", vi: "Đang trong ca trực / Làm nhiệm vụ", exEn: "Sorry, I can't chat right now, I'm on duty.", exVi: "Xin lỗi, giờ tôi không nói chuyện được, tôi đang trong ca trực." },
+            { id: 531, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🪧", en: "On strike", phonetic: "/ɒn straɪk/", vi: "Đang đình công", exEn: "The factory workers went on strike for higher pay.", exVi: "Công nhân nhà máy đã đình công để đòi tăng lương." },
+            { id: 532, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "📅", en: "In advance", phonetic: "/ɪn ədˈvɑːns/", vi: "Trước (đặt trước / làm trước)", exEn: "You need to book the tickets in advance.", exVi: "Bạn cần phải đặt vé trước." },
+            { id: 533, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🙈", en: "By accident", phonetic: "/baɪ ˈæk.sɪ.dənt/", vi: "Vô tình / Lỡ tay", exEn: "I deleted the file by accident.", exVi: "Tôi lỡ tay xóa nhầm tệp tin mất rồi." },
+            { id: 534, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🚶", en: "On my way", phonetic: "/ɒn maɪ weɪ/", vi: "Đang trên đường tới rồi", exEn: "Give me 5 minutes, I'm on my way!", exVi: "Cho mình 5 phút, mình đang trên đường tới rồi!" },
+            { id: 535, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🏃", en: "In a hurry", phonetic: "/ɪn ə ˈhʌr.i/", vi: "Đang vội", exEn: "Sorry, I'm in a hurry!", exVi: "Xin lỗi, tôi đang vội!" },
+{ id: 536, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🚫", en: "Out of order", phonetic: "/aʊt əv ˈɔː.dər/", vi: "Bị hỏng rồi (máy móc, thang máy)", exEn: "The elevator is out of order.", exVi: "Thang máy bị hỏng rồi." },
+{ id: 537, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "😈", en: "On purpose", phonetic: "/ɒn ˈpɜː.pəs/", vi: "Cố tình / Cố ý", exEn: "He did it on purpose!", exVi: "Anh ta cố tình làm thế đấy!" },
+{ id: 538, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🧋", en: "In the mood for", phonetic: "/ɪn ðə muːd fɔːr/", vi: "Đang có hứng / Thèm (ăn, làm gì đó)", exEn: "I'm really in the mood for some bubble tea right now.", exVi: "Tự nhiên giờ mình thèm trà sữa ghê." },
+{ id: 539, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🎁", en: "On the house", phonetic: "/ɒn ðə haʊs/", vi: "Miễn phí (do nhà hàng/quán mời)", exEn: "The owner knows me, so these drinks are on the house!", exVi: "Chủ quán quen mình, nên mấy ly này được miễn phí đấy!" },
+{ id: 540, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "⏰", en: "At the last minute", phonetic: "/æt ðə lɑːst ˈmɪn.ɪt/", vi: "Vào phút chót", exEn: "Ugh, he canceled our trip at the last minute.", exVi: "Chán ghê, cậu ấy hủy chuyến đi của bọn mình vào phút chót." },
+{ id: 541, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "💑", en: "In a relationship / Single", phonetic: "/ɪn ə rɪˈleɪ.ʃən.ʃɪp/", vi: "Đang hẹn hò / Đang độc thân", exEn: "Are you guys in a relationship or just friends?", exVi: "Hai bạn đang hẹn hò hay chỉ là bạn thôi đấy?" },
+{ id: 542, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "💘", en: "Head over heels in love", phonetic: "/hed ˈəʊ.vər hiːlz ɪn lʌv/", vi: "Yêu say đắm / Mê mệt", exEn: "Look at him, he's head over heels in love with her.", exVi: "Nhìn cậu ấy kìa, cậu ấy mê cô ấy như điếu đổ rồi." },
+{ id: 543, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🤝", en: "On good terms", phonetic: "/ɒn ɡʊd tɜːmz/", vi: "Giữ mối quan hệ tốt đẹp (với ai)", exEn: "I'm still on good terms with my ex.", exVi: "Mình vẫn giữ mối quan hệ tốt đẹp với người yêu cũ." },
+{ id: 544, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🗣️", en: "Behind someone's back", phonetic: "/bɪˈhaɪnd ˈsʌm.wʌnz bæk/", vi: "Sau lưng ai đó (nói xấu, làm lén lút)", exEn: "Real friends don't talk trash behind your back.", exVi: "Bạn bè thật sự thì không bao giờ nói xấu sau lưng bạn đâu." },
+{ id: 545, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "😠", en: "In a bad mood / In a good mood", phonetic: "/ɪn ə bæd muːd/", vi: "Đang bực bội (tâm trạng tệ) / Đang vui vẻ", exEn: "Don't talk to her right now, she's in a bad mood.", exVi: "Đừng nói chuyện với cô ấy lúc này, cô ấy đang bực mình đấy." },
+{ id: 546, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🤒", en: "Under the weather", phonetic: "/ˈʌn.dər ðə ˈweð.ər/", vi: "Hơi mệt, khó ở, cảm nhẹ", exEn: "I'm feeling a bit under the weather today, maybe I'll stay home.", exVi: "Hôm nay mình thấy hơi mệt trong người, chắc mình ở nhà thôi." },
+{ id: 547, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "☁️", en: "On cloud nine", phonetic: "/ɒn klaʊd naɪn/", vi: "Vui sướng như trên chín tầng mây", exEn: "She's been on cloud nine since she passed the exam.", exVi: "Cô ấy vui như trên mây từ lúc thi đậu tới giờ." },
+{ id: 548, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "😶", en: "At a loss for words", phonetic: "/æt ə lɒs fɔː wɜːdz/", vi: "Cạn lời, không biết nói gì luôn", exEn: "When I saw what he did, I was completely at a loss for words.", exVi: "Lúc thấy những gì anh ta làm, tôi cạn lời luôn." },
+{ id: 549, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🎲", en: "By chance / By coincidence", phonetic: "/baɪ tʃɑːns/", vi: "Tình cờ, trùng hợp", exEn: "Guess what? I bumped into my old crush by chance at the mall!", exVi: "Đoán xem? Mình tình cờ đụng mặt người thương cũ ở trung tâm thương mại đấy!" },
+{ id: 550, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "⚡", en: "In a rush", phonetic: "/ɪn ə rʌʃ/", vi: "Đang vội vàng, gấp gáp", exEn: "Sorry, I can't talk long, I'm in a rush.", exVi: "Xin lỗi, mình không nói chuyện lâu được, mình đang vội." },
+{ id: 551, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "⛈️", en: "Out of nowhere", phonetic: "/aʊt əv ˈnəʊ.weər/", vi: "Tự nhiên, từ đâu xuất hiện bất thình lình", exEn: "We were just chilling, and out of nowhere, it started pouring.", exVi: "Bọn mình đang ngồi chơi thì tự nhiên trời đổ mưa như trút nước." },
+{ id: 552, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "😲", en: "For real", phonetic: "/fɔː rɪəl/", vi: "Thật sự đấy à / Nghiêm túc đấy", exEn: "Wait, you won the lottery? Are you for real?", exVi: "Khoan, bạn trúng số á? Thật không đấy?" },
+{ id: 101, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🍰", en: "A piece of cake", phonetic: "/ə piːs əv keɪk/", vi: "Dễ như ăn bánh (rất dễ dàng)", exEn: "The English test today was a piece of cake for me.", exVi: "Bài kiểm tra tiếng Anh hôm nay dễ như ăn bánh đối với tôi." },
+            { id: 102, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🌧️", en: "Under the weather", phonetic: "/ˈʌn.dər ðə ˈweð.ər/", vi: "Cảm thấy không khỏe, hơi ốm", exEn: "I am feeling a bit under the weather today.", exVi: "Hôm nay tôi cảm thấy trong người hơi không khỏe." },
+            { id: 103, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🍀", en: "Break a leg", phonetic: "/breɪk ə leɡ/", vi: "Chúc may mắn nhé!", exEn: "You will do great in the interview, break a leg!", exVi: "Bạn sẽ làm tốt trong buổi phỏng vấn thôi, chúc may mắn nhé!" },
+            { id: 104, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "💎", en: "Cost an arm and a leg", phonetic: "/kɒst ən ɑːm ænd ə leɡ/", vi: "Đắt cắt cổ, cực kỳ đắt đỏ", exEn: "That luxury sports car must cost an arm and a leg.", exVi: "Chiếc xe thể thao hạng sang đó chắc hẳn đắt cắt cổ." },
+            { id: 105, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🌙", en: "Once in a blue moon", phonetic: "/wʌns ɪn ə bluː muːn/", vi: "Rất hiếm khi xảy ra", exEn: "My busy brother only visits us once in a blue moon.", exVi: "Anh trai bận rộn của tôi rất hiếm khi ghé thăm chúng tôi." },
+            { id: 173, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "😴", en: "Hit the sack", phonetic: "/hɪt ðə sæk/", vi: "Đi ngủ thôi", exEn: "I am exhausted after a long day, time to hit the sack.", exVi: "Tôi kiệt sức sau một ngày dài rồi, đến giờ đi ngủ thôi." },
+            { id: 174, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🎯", en: "Hit the nail on the head", phonetic: "/hɪt ðə neɪl ɒn ðə hed/", vi: "Nói trúng phóc vấn đề", exEn: "You hit the nail on the head with your analysis.", exVi: "Bạn đã nói trúng phóc vấn đề qua phần phân tích của mình." },
+            { id: 175, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "🤐", en: "Spill the beans", phonetic: "/spɪl ðə biːnz/", vi: "Tiết lộ bí mật", exEn: "Please do not spill the beans about the surprise party!", exVi: "Làm ơn đừng tiết lộ bí mật về bữa tiệc bất ngờ nhé!" },
+            { id: 176, topic: "idioms", topicName: "Cụm giới từ & Thành ngữ", icon: "💪", en: "Bite the bullet", phonetic: "/baɪt ðə ˈbʊl.ɪt/", vi: "Cắn răng chịu đựng / Dũng cảm đối mặt", exEn: "I hate going to the dentist, so I just have to bite the bullet.", exVi: "Tôi ghét đi khám răng nên đành phải dũng cảm đối mặt thôi." },
 
             // 18. Giao tiếp công sở (Office & Work )
             { id: 106, topic: "office", topicName: "Giao tiếp công sở", icon: "📊", en: "Presentation", phonetic: "/ˌprez.ənˈteɪ.ʃən/", vi: "Bài thuyết trình", exEn: "She gave an impressive presentation to the clients.", exVi: "Cô ấy đã có một bài thuyết trình ấn tượng trước khách hàng." },
@@ -942,7 +828,9 @@
             {"id": 374, "topic": "countries", "topicName": "195 Quốc gia, Thủ đô & Ngôn ngữ", "icon": "🌏", "en": "Yemen", "phonetic": "[Thủ đô: Sana'a]", "vi": "Yemen • Thủ đô: Sana'a (Châu Á • Ngôn ngữ: Tiếng Ả Rập)", "exEn": "The capital of Yemen is Sana'a, located in Châu Á, where Arabic is spoken.", "exVi": "Thủ đô của Yemen là Sana'a (Châu Á), ngôn ngữ chính là Tiếng Ả Rập."},
             {"id": 375, "topic": "countries", "topicName": "195 Quốc gia, Thủ đô & Ngôn ngữ", "icon": "🌍", "en": "Zambia", "phonetic": "[Thủ đô: Lusaka]", "vi": "Zambia • Thủ đô: Lusaka (Châu Phi • Ngôn ngữ: Tiếng Anh)", "exEn": "The capital of Zambia is Lusaka, located in Châu Phi, where English is spoken.", "exVi": "Thủ đô của Zambia là Lusaka (Châu Phi), ngôn ngữ chính là Tiếng Anh."},
             {"id": 376, "topic": "countries", "topicName": "195 Quốc gia, Thủ đô & Ngôn ngữ", "icon": "🌍", "en": "Zimbabwe", "phonetic": "[Thủ đô: Harare]", "vi": "Zimbabwe • Thủ đô: Harare (Châu Phi • Ngôn ngữ: Tiếng Anh, Tiếng Shona, Tiếng Ndebele)", "exEn": "The capital of Zimbabwe is Harare, located in Châu Phi, where English, Shona, Ndebele is spoken.", "exVi": "Thủ đô của Zimbabwe là Harare (Châu Phi), ngôn ngữ chính là Tiếng Anh, Tiếng Shona, Tiếng Ndebele."},
-              // 20. Từ Đồng nghĩa & Trái nghĩa (Synonyms & Antonyms)
+        
+
+                    // 20. Từ Đồng nghĩa & Trái nghĩa (Synonyms & Antonyms)
             { id: 377, topic: "syn_ant_topic", topicName: "Đồng nghĩa & Trái nghĩa", icon: "😊", en: "Happy = Joyful", phonetic: "/ˈhæp.i/ = /ˈdʒɔɪ.fəl/", vi: "Vui vẻ, hạnh phúc (Đồng nghĩa)", exEn: "She felt happy and joyful when she heard the good news.", exVi: "Cô ấy cảm thấy vui vẻ và hạnh phúc khi nghe tin tốt lành." },
             { id: 378, topic: "syn_ant_topic", topicName: "Đồng nghĩa & Trái nghĩa", icon: "😢", en: "Happy ≠ Miserable", phonetic: "/ˈhæp.i/ ≠ /ˈmɪz.ər.ə.bəl/", vi: "Vui vẻ ≠ Buồn bã, khổ sở (Trái nghĩa)", exEn: "He looked miserable at first, but soon became happy again.", exVi: "Lúc đầu trông anh ấy rất khổ sở, nhưng chẳng mấy chốc đã vui vẻ trở lại." },
             { id: 379, topic: "syn_ant_topic", topicName: "Đồng nghĩa & Trái nghĩa", icon: "🐘", en: "Enormous = Huge", phonetic: "/ɪˈnɔː.məs/ = /hjuːdʒ/", vi: "Khổng lồ, to lớn (Đồng nghĩa)", exEn: "They built an enormous, huge stadium in the city center.", exVi: "Họ đã xây dựng một sân vận động khổng lồ ở trung tâm thành phố." },
@@ -1111,7 +999,7 @@
 
 
  const TOPICS = [
-            { id: "all", name: "Tất cả 23 chủ đề (Tổng hợp)", icon: "🌟" },
+            { id: "all", name: "Tất cả 19 chủ đề (Tổng hợp)", icon: "🌟" },
             { id: "house", name: "1. Nhà cửa & Phòng ốc", icon: "🏠" },
             { id: "furniture", name: "2. Đồ dùng trong nhà", icon: "🛋️" },
             { id: "study", name: "3. Học tập & Môn học", icon: "📚" },
@@ -1130,7 +1018,8 @@
             { id: "tech_ai", name: "16. Công nghệ & Trí tuệ nhân tạo (AI)", icon: "🤖" },
             { id: "environment", name: "17. Bảo vệ Môi trường & Thiên nhiên", icon: "🌱" },
             { id: "phrasal_verbs", name: "18. Cụm động từ (Phrasal Verbs)", icon: "⏰" },
-            { id: "idioms", name: "19. Thành ngữ thông dụng (Idioms)", icon: "🍰" },
+            
+            { id: "idioms", name: "19. Cụm giới từ & Thành ngữ  (Prepositional Phrases & Idioms", icon: "🍰" },
             { id: "syn_ant_topic", name: "20. Đồng nghĩa & Trái nghĩa", icon: "⚖️" },
             { id: "riddles_topic", name: "21. Câu đố vui Tiếng Anh", icon: "🧠" },
 
@@ -1449,263 +1338,15 @@
         document.getElementById('search-input').addEventListener('input', renderVocabGrid);
 
         // ==========================================
-        // HỆ THỐNG 11 DẠNG BÀI TẬP ĐA DẠNG
+        // HỆ THỐNG 6 DẠNG BÀI TẬP ĐA DẠNG
         // ==========================================
-        const PASSAGE_LISTENING_DATA = [
-            {
-                id: 1,
-                topic: "Routine & Family",
-                title: "Morning Routine at Home",
-                passage: "Every morning, Sarah wakes up at six thirty. She brushes her teeth in the bathroom and goes to the kitchen to make breakfast. Her father reads the newspaper in the living room while drinking hot coffee.",
-                question: "Where does Sarah's father read the newspaper?",
-                correct: "In the living room",
-                options: [
-                    "In the living room",
-                    "In the kitchen",
-                    "On the balcony",
-                    "In the bedroom"
-                ],
-                viExplanation: "Đoạn văn nói: 'Her father reads the newspaper in the living room while drinking hot coffee.' (Bố của Sarah đọc báo ở phòng khách trong khi uống cà phê nóng)."
-            },
-            {
-                id: 2,
-                topic: "Health & Weather",
-                title: "A Rainy Afternoon",
-                passage: "Yesterday afternoon, there was a heavy thunderstorm in the city. Tom forgot his umbrella and got completely wet on his way home from school. This morning, he woke up with a sore throat and a high fever.",
-                question: "Why did Tom get wet yesterday afternoon?",
-                correct: "Because he forgot his umbrella",
-                options: [
-                    "Because he forgot his umbrella",
-                    "Because he went swimming in the pool",
-                    "Because his bicycle broke down",
-                    "Because he played football in the park"
-                ],
-                viExplanation: "Đoạn văn nói: 'Tom forgot his umbrella and got completely wet on his way home from school.' (Tom quên mang ô nên bị ướt sũng trên đường đi học về)."
-            },
-            {
-                id: 3,
-                topic: "Environment",
-                title: "Protecting Our Planet",
-                passage: "Greenhill School started an eco-friendly project last month. Students bring reusable water bottles instead of single-use plastic ones. Every Friday afternoon, they also plant young trees around the schoolyard and sort paper for recycling.",
-                question: "What do students do every Friday afternoon?",
-                correct: "They plant trees and sort paper for recycling",
-                options: [
-                    "They plant trees and sort paper for recycling",
-                    "They clean the local beach",
-                    "They buy new plastic bottles",
-                    "They visit a science museum"
-                ],
-                viExplanation: "Đoạn văn nói: 'Every Friday afternoon, they also plant young trees around the schoolyard and sort paper for recycling.' (Mỗi chiều thứ Sáu, học sinh trồng cây non quanh sân trường và phân loại giấy để tái chế)."
-            },
-            {
-                id: 4,
-                topic: "Technology & AI",
-                title: "Smart Learning with AI",
-                passage: "Artificial intelligence is changing the way students learn foreign languages. With voice recognition apps, learners can practice English pronunciation at home and get instant feedback. However, teachers remind students to protect their cybersecurity and never share private passwords online.",
-                question: "How does voice recognition help language learners?",
-                correct: "It helps them practice pronunciation and get instant feedback",
-                options: [
-                    "It helps them practice pronunciation and get instant feedback",
-                    "It writes all their homework automatically",
-                    "It replaces all school teachers",
-                    "It increases their internet bandwidth"
-                ],
-                viExplanation: "Đoạn văn nói: 'With voice recognition apps, learners can practice English pronunciation at home and get instant feedback.' (Với ứng dụng nhận diện giọng nói, người học có thể luyện phát âm ở nhà và nhận phản hồi ngay lập tức)."
-            },
-            {
-                id: 5,
-                topic: "Restaurant & Food",
-                title: "Dinner at an Italian Restaurant",
-                passage: "Last Saturday, Lisa and her friends had dinner at a cozy Italian restaurant. They ordered fresh vegetable soup as an appetizer and shared a large plate of spaghetti for the main course. For dessert, everyone chose sweet strawberry ice cream.",
-                question: "What did Lisa and her friends order as an appetizer?",
-                correct: "Fresh vegetable soup",
-                options: [
-                    "Fresh vegetable soup",
-                    "Grilled salmon with lemon",
-                    "Strawberry ice cream",
-                    "Crispy French fries"
-                ],
-                viExplanation: "Đoạn văn nói: 'They ordered fresh vegetable soup as an appetizer...' (Họ đã gọi súp rau củ tươi làm món khai vị)."
-            },
-            {
-                id: 6,
-                topic: "Sports & Hobbies",
-                title: "Weekend Sports Club",
-                passage: "David loves outdoor sports. On Saturday mornings, he goes cycling in the countryside with his older brother. On Sunday afternoons, he plays badminton with his classmates at the community center because it keeps him energetic and healthy.",
-                question: "Who does David go cycling with on Saturday mornings?",
-                correct: "His older brother",
-                options: [
-                    "His older brother",
-                    "His classmates",
-                    "His English teacher",
-                    "His father"
-                ],
-                viExplanation: "Đoạn văn nói: 'On Saturday mornings, he goes cycling in the countryside with his older brother.' (Vào sáng thứ Bảy, cậu ấy đạp xe ở vùng quê cùng anh trai mình)."
-            },
-            {
-                id: 7,
-                topic: "Travel & Geography",
-                title: "A Trip to Japan",
-                passage: "Next spring, Mai is flying to Tokyo, the capital city of Japan. She wants to see the pink cherry blossoms blooming in the parks and ride the high-speed bullet train. She has already packed her camera and warm jacket in her suitcase.",
-                question: "What does Mai want to see in Tokyo?",
-                correct: "The pink cherry blossoms blooming in the parks",
-                options: [
-                    "The pink cherry blossoms blooming in the parks",
-                    "Giant pandas eating green bamboo",
-                    "Ancient pyramids in the desert",
-                    "Kangaroo families in the wild"
-                ],
-                viExplanation: "Đoạn văn nói: 'She wants to see the pink cherry blossoms blooming in the parks...' (Mai muốn ngắm hoa anh đào hồng nở rộ trong các công viên)."
-            },
-            {
-                id: 8,
-                topic: "Office & Work",
-                title: "Preparing for a Presentation",
-                passage: "Today is Wednesday, and Kevin is working hard on his marketing presentation. The deadline is Friday morning, so he asked his colleague Anna to review the slides and check the project budget. Together, they want to make sure every number is accurate.",
-                question: "When is the deadline for Kevin's presentation?",
-                correct: "Friday morning",
-                options: [
-                    "Friday morning",
-                    "Wednesday afternoon",
-                    "Monday evening",
-                    "Saturday night"
-                ],
-                viExplanation: "Đoạn văn nói: 'The deadline is Friday morning...' (Hạn chót hoàn thành bài thuyết trình là sáng thứ Sáu)."
-            },
-            {
-                id: 9,
-                topic: "Music & Arts",
-                title: "The School Concert",
-                passage: "The annual music concert at Riverside High School was a huge success last night. Emily played a classical melody on her violin, while the school orchestra performed a famous symphony. Hundreds of parents clapped loudly at the end of the show.",
-                question: "Which instrument did Emily play at the concert?",
-                correct: "The violin",
-                options: [
-                    "The violin",
-                    "The acoustic guitar",
-                    "The drum set",
-                    "The grand piano"
-                ],
-                viExplanation: "Đoạn văn nói: 'Emily played a classical melody on her violin...' (Emily đã chơi một giai điệu cổ điển trên cây đàn vĩ cầm của mình)."
-            },
-            {
-                id: 10,
-                topic: "Wildlife & Nature",
-                title: "Amazing Sea Creatures",
-                passage: "Dolphins are among the smartest animals in the ocean. They live in groups, communicate with each other using clicks and whistles, and swim very fast. Unlike fish, dolphins are marine mammals that need to come to the surface to breathe air.",
-                question: "Why do dolphins come to the surface of the ocean?",
-                correct: "To breathe air",
-                options: [
-                    "To breathe air",
-                    "To catch flying birds",
-                    "To sleep on the rocks",
-                    "To hide from sharks"
-                ],
-                viExplanation: "Đoạn văn nói: '...dolphins are marine mammals that need to come to the surface to breathe air.' (Cá heo là động vật có vú ở biển nên cần ngoi lên mặt nước để hít thở không khí)."
-            }
-        ];
-
-        const CROSSWORD_PUZZLES = [
-            {
-                id: 1,
-                title: "Ô chữ 1: Động vật & Thiên nhiên (Animals & Nature)",
-                keyword: "PLANET",
-                keywordMeaning: "Hành tinh (Trái Đất)",
-                rows: [
-                    { word: "PENGUIN", keyIdx: 0, clueEn: "A black and white flightless bird that swims very fast.", clueVi: "Chim cánh cụt (7 chữ cái)" },
-                    { word: "DOLPHIN", keyIdx: 2, clueEn: "An intelligent marine mammal that loves to jump.", clueVi: "Cá heo thông minh (7 chữ cái)" },
-                    { word: "PANDA", keyIdx: 1, clueEn: "A black-and-white bear that eats bamboo.", clueVi: "Gấu trúc ăn tre (5 chữ cái)" },
-                    { word: "BANYAN", keyIdx: 2, clueEn: "An ancient village tree with wide shade.", clueVi: "Cây đa cổ thụ (6 chữ cái)" },
-                    { word: "EAGLE", keyIdx: 0, clueEn: "A large bird of prey that soars high in the sky.", clueVi: "Chim đại bàng (5 chữ cái)" },
-                    { word: "LOTUS", keyIdx: 2, clueEn: "A pure pink flower that grows in muddy ponds.", clueVi: "Hoa sen hồng (5 chữ cái)" }
-                ]
-            },
-            {
-                id: 2,
-                title: "Ô chữ 2: Ngôi nhà & Đồ dùng (Home & Furniture)",
-                keyword: "WINDOW",
-                keywordMeaning: "Cửa sổ ngôi nhà",
-                rows: [
-                    { word: "WARDROBE", keyIdx: 0, clueEn: "A tall cupboard where you hang your clothes.", clueVi: "Tủ đựng quần áo (8 chữ cái)" },
-                    { word: "KITCHEN", keyIdx: 1, clueEn: "The room where your mother cooks dinner.", clueVi: "Nhà bếp (7 chữ cái)" },
-                    { word: "BALCONY", keyIdx: 5, clueEn: "An outdoor platform attached to an upper floor.", clueVi: "Ban công trồng hoa (7 chữ cái)" },
-                    { word: "BEDROOM", keyIdx: 2, clueEn: "The quiet room where you sleep at night.", clueVi: "Phòng ngủ (7 chữ cái)" },
-                    { word: "SOFA", keyIdx: 1, clueEn: "A long comfortable seat in the living room.", clueVi: "Ghế sô-pha (4 chữ cái)" },
-                    { word: "PILLOW", keyIdx: 5, clueEn: "A soft cushion you rest your head on in bed.", clueVi: "Cái gối ngủ (6 chữ cái)" }
-                ]
-            },
-            {
-                id: 3,
-                title: "Ô chữ 3: Ẩm thực & Thức uống (Food & Drinks)",
-                keyword: "HEALTH",
-                keywordMeaning: "Sức khỏe dồi dào",
-                rows: [
-                    { word: "SHRIMP", keyIdx: 1, clueEn: "A small curved seafood animal that turns pink when cooked.", clueVi: "Con tôm (6 chữ cái)" },
-                    { word: "DESSERT", keyIdx: 1, clueEn: "Sweet food eaten at the end of a meal.", clueVi: "Món tráng miệng (7 chữ cái)" },
-                    { word: "AVOCADO", keyIdx: 0, clueEn: "A creamy green fruit often eaten on toast.", clueVi: "Quả bơ (7 chữ cái)" },
-                    { word: "SALMON", keyIdx: 2, clueEn: "A pink fish rich in omega-3, delicious when grilled.", clueVi: "Cá hồi (6 chữ cái)" },
-                    { word: "CARROT", keyIdx: 5, clueEn: "A crunchy orange root vegetable that rabbits love.", clueVi: "Củ cà rốt (6 chữ cái)" },
-                    { word: "SPINACH", keyIdx: 6, clueEn: "A dark green leafy vegetable rich in iron.", clueVi: "Rau chân vịt / Cải bó xôi (7 chữ cái)" }
-                ]
-            },
-            {
-                id: 4,
-                title: "Ô chữ 4: Công nghệ & Học tập (Tech & Study)",
-                keyword: "FUTURE",
-                keywordMeaning: "Tương lai tươi sáng",
-                rows: [
-                    { word: "SOFTWARE", keyIdx: 2, clueEn: "Programs and applications running on a computer.", clueVi: "Phần mềm máy tính (8 chữ cái)" },
-                    { word: "BACKUP", keyIdx: 4, clueEn: "An extra copy of important computer files.", clueVi: "Bản sao lưu dữ liệu (6 chữ cái)" },
-                    { word: "HISTORY", keyIdx: 3, clueEn: "The school subject about past events and civilizations.", clueVi: "Môn Lịch sử (7 chữ cái)" },
-                    { word: "ROBOT", keyIdx: 0, clueEn: "An automated machine that can perform human tasks.", clueVi: "Người máy tự động (5 chữ cái)" },
-                    { word: "PHYSICS", keyIdx: 3, clueEn: "The science of energy, gravity, and motion.", clueVi: "Môn Vật lý (7 chữ cái)" },
-                    { word: "SCIENCE", keyIdx: 6, clueEn: "The study of the natural world through experiments.", clueVi: "Khoa học tự nhiên (7 chữ cái)" }
-                ]
-            },
-            {
-                id: 5,
-                title: "Ô chữ 5: Thời tiết & Môi trường (Weather & Earth)",
-                keyword: "FOREST",
-                keywordMeaning: "Khu rừng xanh tươi",
-                rows: [
-                    { word: "FOGGY", keyIdx: 0, clueEn: "Weather with thick mist making it hard to see.", clueVi: "Có sương mù dày đặc (5 chữ cái)" },
-                    { word: "RAINBOW", keyIdx: 5, clueEn: "Seven colorful arcs in the sky after rain.", clueVi: "Cầu vồng sau mưa (7 chữ cái)" },
-                    { word: "BREEZY", keyIdx: 1, clueEn: "Pleasantly windy and cool.", clueVi: "Có gió hiu hiu mát (6 chữ cái)" },
-                    { word: "HUMID", keyIdx: 0, clueEn: "Air containing a high amount of water vapor.", clueVi: "Ẩm ướt, nồm ẩm (5 chữ cái)" },
-                    { word: "SOLAR", keyIdx: 0, clueEn: "Clean energy coming from the sun.", clueVi: "Thuộc về năng lượng mặt trời (5 chữ cái)" },
-                    { word: "CLIMATE", keyIdx: 5, clueEn: "The general weather conditions of a region over years.", clueVi: "Khí hậu (7 chữ cái)" }
-                ]
-            },
-            {
-                id: 6,
-                title: "Ô chữ 6: Thể thao & Âm nhạc (Sports & Music)",
-                keyword: "MELODY",
-                keywordMeaning: "Giai điệu du dương",
-                rows: [
-                    { word: "DRUMS", keyIdx: 3, clueEn: "Percussion instruments played with sticks.", clueVi: "Bộ trống (5 chữ cái)" },
-                    { word: "TENNIS", keyIdx: 1, clueEn: "A racket sport played over a net on a court.", clueVi: "Môn quần vợt (6 chữ cái)" },
-                    { word: "VIOLIN", keyIdx: 3, clueEn: "A four-stringed wooden instrument played with a bow.", clueVi: "Đàn vĩ cầm (6 chữ cái)" },
-                    { word: "CONCERT", keyIdx: 1, clueEn: "A live musical performance in front of an audience.", clueVi: "Buổi hòa nhạc (7 chữ cái)" },
-                    { word: "RHYTHM", keyIdx: 0, clueEn: "A strong, regular, repeated pattern of sound or beat.", clueVi: "Nhịp điệu bài hát (6 chữ cái)" },
-                    { word: "CYCLING", keyIdx: 1, clueEn: "The sport of riding a bicycle.", clueVi: "Môn đua xe đạp (7 chữ cái)" }
-                ]
-            }
-        ];
-
-        let currentCrossword = null;
-        let crosswordSolved = false;
-
         const EX_MODE_TITLES = {
             scramble: "1. Xếp từ đã bị xáo trộn các chữ cái",
             en_to_vi_word: "2. Dịch từ đơn: Tiếng Anh → Tiếng Việt",
             vi_to_en_word: "3. Dịch từ đơn: Tiếng Việt → Tiếng Anh",
             syn_ant: "4. Tìm từ Đồng nghĩa hoặc Trái nghĩa",
             en_to_vi_sent: "5. Dịch câu giao tiếp: Tiếng Anh → Tiếng Việt",
-            vi_to_en_sent: "6. Dịch câu giao tiếp: Tiếng Việt → Tiếng Anh",
-            riddles_quiz: "7. Giải câu đố vui Tiếng Anh (English Riddles)",
-            listen_word: "8. Nghe phát âm và chọn từ Tiếng Anh đúng",
-            listen_passage: "9. Nghe đoạn văn Tiếng Anh và chọn câu trả lời đúng",
-            crossword: "10. Giải Ô Chữ Tiếng Anh — Tìm Từ Khóa Hàng Dọc",
-            fill_in_ex: "11. Điền từ Tiếng Anh vào chỗ trống"
+            vi_to_en_sent: "6. Dịch câu giao tiếp: Tiếng Việt → Tiếng Anh"
         };
 
         function selectExerciseMode(mode) {
@@ -1922,352 +1563,6 @@
                     </div>
                 `;
             }
-        
-            else if (currentExerciseMode === 'riddles_quiz') {
-                const riddlePool = VOCAB_DATA.filter(v => v.topic === 'riddles_topic');
-                const target = riddlePool[Math.floor(Math.random() * riddlePool.length)];
-                currentExData = target;
-                document.getElementById('ex-topic-hint').textContent = `Chủ đề: Câu đố vui tư duy Tiếng Anh (${riddlePool.length} câu đố)`;
-
-                const distractors = [];
-                while (distractors.length < 3) {
-                    const rand = riddlePool[Math.floor(Math.random() * riddlePool.length)];
-                    if (rand.id !== target.id && !distractors.some(d => d.id === rand.id)) distractors.push(rand);
-                }
-                const options = [target, ...distractors].sort(() => Math.random() - 0.5);
-                speakEnglish(target.exEn);
-
-                workspace.innerHTML = `
-                    <div class="mb-6 bg-amber-50/80 border border-amber-200 rounded-2xl p-5">
-                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                            <span class="text-xs font-extrabold text-amber-800 uppercase bg-amber-200/70 px-3 py-1 rounded-full">
-                                <i class="fa-solid fa-lightbulb mr-1"></i> Đố vui Tiếng Anh — What am I?
-                            </span>
-                            <div class="flex items-center gap-2">
-                                <button onclick="speakEnglish('${target.exEn.replace(/'/g, "\'")}')" class="text-xs font-bold bg-amber-600 text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-amber-700 shadow-sm">
-                                    <i class="fa-solid fa-volume-high"></i> Nghe câu đố
-                                </button>
-                                <button onclick="document.getElementById('riddle-vi-hint').classList.toggle('hidden')" class="text-xs font-bold bg-white border border-amber-300 text-amber-800 px-3 py-1.5 rounded-lg hover:bg-amber-100">
-                                    <i class="fa-solid fa-language"></i> Dịch gợi ý
-                                </button>
-                            </div>
-                        </div>
-                        <p class="text-lg sm:text-xl font-extrabold text-slate-800 leading-relaxed">"${target.exEn}"</p>
-                        <p id="riddle-vi-hint" class="hidden text-sm font-medium text-amber-900 bg-white/90 border border-amber-200 rounded-xl p-3 mt-3 italic">
-                            💡 Gợi ý Tiếng Việt: ${target.exVi}
-                        </p>
-                    </div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        ${options.map((opt, i) => `
-                            <button onclick="checkMultiChoiceAnswer(${opt.id === target.id}, '${target.en.replace(/'/g, "\'")} — ${target.vi.replace(/'/g, "\'")}', this, '${target.en.replace(/'/g, "\'")}')"
-                                    class="ex-opt-btn text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-amber-400 hover:bg-amber-50/50 transition font-bold text-slate-700 flex items-center gap-3">
-                                <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-600 flex items-center justify-center text-xs font-extrabold shrink-0">${['A','B','C','D'][i]}</span>
-                                <span class="text-2xl">${opt.icon}</span>
-                                <div>
-                                    <div class="text-base font-extrabold text-slate-800">${opt.en}</div>
-                                    <div class="text-xs text-slate-500">${opt.vi.replace(' (Đố vui)', '')}</div>
-                                </div>
-                            </button>
-                        `).join('')}
-                    </div>
-                `;
-            }
-            else if (currentExerciseMode === 'listen_word') {
-                const listenPool = pool.filter(v => v.topic !== 'riddles_topic' && v.topic !== 'syn_ant_topic');
-                const activePool = listenPool.length >= 4 ? listenPool : pool;
-                const target = activePool[Math.floor(Math.random() * activePool.length)];
-                currentExData = target;
-                document.getElementById('ex-topic-hint').textContent = `Chủ đề: ${target.topicName}`;
-
-                const distractors = [];
-                while (distractors.length < 3) {
-                    const rand = VOCAB_DATA[Math.floor(Math.random() * VOCAB_DATA.length)];
-                    if (rand.id !== target.id && rand.topic !== 'riddles_topic' && rand.topic !== 'syn_ant_topic' && !distractors.some(d => d.id === rand.id)) {
-                        distractors.push(rand);
-                    }
-                }
-                const options = [target, ...distractors].sort(() => Math.random() - 0.5);
-                speakEnglish(target.en);
-
-                workspace.innerHTML = `
-                    <div class="text-center mb-6">
-                        <p class="text-xs font-bold text-slate-400 uppercase mb-3">Bấm nút loa để nghe phát âm và chọn từ Tiếng Anh đúng:</p>
-                        <div class="inline-flex flex-col items-center gap-2 bg-cyan-50 border-2 border-cyan-200 px-8 py-5 rounded-3xl shadow-sm">
-                            <button onclick="speakEnglish('${target.en.replace(/'/g, "\'")}')" class="w-16 h-16 rounded-full bg-gradient-to-br from-cyan-500 to-blue-600 text-white text-2xl flex items-center justify-center shadow-lg hover:scale-105 active:scale-95 transition">
-                                <i class="fa-solid fa-volume-high"></i>
-                            </button>
-                            <span class="text-xs font-extrabold text-cyan-800 mt-1">Bấm để nghe lại từ</span>
-                            <button onclick="document.getElementById('listen-word-vi-hint').classList.toggle('hidden')" class="text-[11px] font-bold text-slate-500 hover:text-cyan-700 underline mt-1">
-                                Xem gợi ý nghĩa Tiếng Việt
-                            </button>
-                            <p id="listen-word-vi-hint" class="hidden text-xs font-bold text-cyan-900 bg-white px-3 py-1 rounded-lg border border-cyan-200">
-                                Nghĩa: ${target.vi}
-                            </p>
-                        </div>
-                    </div>
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-3">
-                        ${options.map((opt, i) => `
-                            <button onclick="checkMultiChoiceAnswer(${opt.id === target.id}, '${target.en.replace(/'/g, "\'")} (${target.vi.replace(/'/g, "\'")})', this, '${target.en.replace(/'/g, "\'")}')"
-                                    class="ex-opt-btn text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-cyan-400 hover:bg-cyan-50/50 transition font-bold text-slate-700 flex items-center gap-3">
-                                <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-600 flex items-center justify-center text-xs font-extrabold shrink-0">${['A','B','C','D'][i]}</span>
-                                <div>
-                                    <div class="text-base sm:text-lg font-extrabold text-slate-800">${opt.en}</div>
-                                    <div class="text-xs font-mono text-slate-400">${opt.phonetic}</div>
-                                </div>
-                            </button>
-                        `).join('')}
-                    </div>
-                `;
-            }
-            else if (currentExerciseMode === 'listen_passage') {
-                const item = PASSAGE_LISTENING_DATA[Math.floor(Math.random() * PASSAGE_LISTENING_DATA.length)];
-                currentExData = item;
-                document.getElementById('ex-topic-hint').textContent = `Luyện nghe hiểu đoạn văn • Chủ đề: ${item.topic}`;
-
-                const opts = item.options.slice().sort(() => Math.random() - 0.5);
-                speakEnglish(item.passage);
-
-                workspace.innerHTML = `
-                    <div class="mb-6 bg-teal-50/80 border border-teal-200 rounded-2xl p-5">
-                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                            <span class="text-xs font-extrabold text-teal-800 uppercase bg-teal-200/70 px-3 py-1 rounded-full">
-                                <i class="fa-solid fa-headphones mr-1"></i> ${item.title}
-                            </span>
-                            <div class="flex items-center gap-2">
-                                <button onclick="speakEnglish('${item.passage.replace(/'/g, "\'")}')" class="text-xs font-bold bg-teal-600 text-white px-3.5 py-2 rounded-xl flex items-center gap-1.5 hover:bg-teal-700 shadow-sm">
-                                    <i class="fa-solid fa-play"></i> Nghe đoạn văn
-                                </button>
-                                <button onclick="window.speechSynthesis.cancel()" class="text-xs font-bold bg-slate-200 text-slate-700 px-3 py-2 rounded-xl hover:bg-slate-300" title="Dừng đọc">
-                                    <i class="fa-solid fa-stop"></i>
-                                </button>
-                                <button onclick="document.getElementById('passage-transcript-box').classList.toggle('hidden')" class="text-xs font-bold bg-white border border-teal-300 text-teal-800 px-3 py-2 rounded-xl hover:bg-teal-100">
-                                    <i class="fa-solid fa-eye"></i> Xem lời thoại
-                                </button>
-                            </div>
-                        </div>
-
-                        <div id="passage-transcript-box" class="hidden bg-white border border-teal-200 rounded-xl p-3.5 mb-3 text-sm text-slate-700 leading-relaxed font-medium">
-                            <span class="text-[11px] font-extrabold uppercase text-teal-600 block mb-1">Nội dung đoạn văn (Transcript):</span>
-                            "${item.passage}"
-                        </div>
-
-                        <div class="bg-white/95 border border-teal-100 rounded-xl p-4 mt-2">
-                            <div class="flex items-center justify-between gap-2">
-                                <p class="text-xs font-bold text-teal-700 uppercase">Câu hỏi đọc hiểu (Question):</p>
-                                <button onclick="speakEnglish('${item.question.replace(/'/g, "\'")}')" class="text-xs font-bold text-teal-600 hover:text-teal-800 flex items-center gap-1">
-                                    <i class="fa-solid fa-volume-high"></i> Nghe câu hỏi
-                                </button>
-                            </div>
-                            <p class="text-base sm:text-lg font-extrabold text-slate-800 mt-1">${item.question}</p>
-                        </div>
-                    </div>
-
-                    <div class="space-y-2.5">
-                        ${opts.map((optText, i) => `
-                            <button onclick="checkPassageAnswer(${optText === item.correct}, '${item.correct.replace(/'/g, "\'")}', this)"
-                                    class="ex-opt-btn w-full text-left p-4 rounded-2xl border-2 border-slate-200 hover:border-teal-400 hover:bg-teal-50/40 transition font-bold text-slate-700 flex items-center gap-3">
-                                <span class="w-8 h-8 rounded-lg bg-slate-100 text-slate-600 flex items-center justify-center text-xs font-extrabold shrink-0">${['A','B','C','D'][i]}</span>
-                                <span class="text-sm sm:text-base">${optText}</span>
-                            </button>
-                        `).join('')}
-                    </div>
-                `;
-            }
-            else if (currentExerciseMode === 'crossword') {
-                let nextIdx = 0;
-                if (currentCrossword) {
-                    const curIdx = CROSSWORD_PUZZLES.findIndex(p => p.id === currentCrossword.id);
-                    nextIdx = (curIdx + 1) % CROSSWORD_PUZZLES.length;
-                }
-                const puzzle = CROSSWORD_PUZZLES[nextIdx];
-                currentCrossword = puzzle;
-                currentExData = puzzle;
-                crosswordSolved = false;
-                document.getElementById('ex-topic-hint').textContent = `${puzzle.title} (${puzzle.rows.length} hàng ngang)`;
-
-                // Calculate alignment offsets so the keyword column lines up vertically
-                const maxKeyIdx = Math.max(...puzzle.rows.map(r => r.keyIdx));
-                const maxTotalCols = Math.max(...puzzle.rows.map(r => (maxKeyIdx - r.keyIdx) + r.word.length));
-
-                let gridHtml = '';
-                puzzle.rows.forEach((row, rIdx) => {
-                    const leftPad = maxKeyIdx - row.keyIdx;
-                    const rightPad = maxTotalCols - (leftPad + row.word.length);
-                    let rowCells = `<span class="w-6 text-xs font-black text-violet-700 text-right mr-1.5 shrink-0">${rIdx + 1}.</span>`;
-
-                    for (let p = 0; p < leftPad; p++) {
-                        rowCells += `<div class="w-[34px] h-[34px] sm:w-[40px] sm:h-[40px] shrink-0"></div>`;
-                    }
-
-                    for (let cIdx = 0; cIdx < row.word.length; cIdx++) {
-                        const isKey = cIdx === row.keyIdx;
-                        const borderClass = isKey
-                            ? 'border-2 border-amber-500 bg-amber-50 text-amber-950 ring-1 ring-amber-300'
-                            : 'border-2 border-slate-300 bg-white text-slate-800';
-                        rowCells += `
-                            <input type="text" maxlength="1"
-                                   id="cw-cell-${rIdx}-${cIdx}"
-                                   data-row="${rIdx}" data-col="${cIdx}"
-                                   oninput="handleCrosswordInput(this, ${rIdx}, ${cIdx}, ${row.word.length})"
-                                   onkeydown="handleCrosswordKeydown(event, ${rIdx}, ${cIdx}, ${row.word.length})"
-                                   class="cw-cell ${borderClass} shrink-0 shadow-xs"
-                                   autocomplete="off" autocorrect="off" spellcheck="false">
-                        `;
-                    }
-
-                    for (let p = 0; p < rightPad; p++) {
-                        rowCells += `<div class="w-[34px] h-[34px] sm:w-[40px] sm:h-[40px] shrink-0"></div>`;
-                    }
-
-                    rowCells += `
-                        <button onclick="speakEnglish('${row.word}')" class="ml-2 w-8 h-8 rounded-lg bg-violet-100 hover:bg-violet-600 text-violet-700 hover:text-white flex items-center justify-center shrink-0 transition" title="Nghe từ hàng ${rIdx + 1}">
-                            <i class="fa-solid fa-volume-high text-xs"></i>
-                        </button>
-                    `;
-
-                    gridHtml += `<div class="flex items-center gap-1 justify-center my-1">${rowCells}</div>`;
-                });
-
-                workspace.innerHTML = `
-                    <div class="bg-violet-50/70 border border-violet-200 rounded-2xl p-4 mb-5">
-                        <div class="flex flex-wrap items-center justify-between gap-2 mb-3">
-                            <div>
-                                <h3 class="text-base sm:text-lg font-extrabold text-violet-950">${puzzle.title}</h3>
-                                <p class="text-xs text-violet-700">Điền các từ hàng ngang để mở khóa <strong>Từ Khóa Hàng Dọc (${puzzle.keyword.length} chữ cái màu vàng)</strong>!</p>
-                            </div>
-                            <select onchange="selectSpecificCrossword(this.value)" class="text-xs bg-white border border-violet-300 rounded-xl px-2.5 py-1.5 font-bold text-violet-900">
-                                ${CROSSWORD_PUZZLES.map((p, idx) => `<option value="${idx}" ${idx === nextIdx ? 'selected' : ''}>Bộ ô chữ #${idx + 1}</option>`).join('')}
-                            </select>
-                        </div>
-
-                        <div class="overflow-x-auto py-2 bg-white/90 rounded-xl border border-violet-100 px-2">
-                            ${gridHtml}
-                        </div>
-
-                        <div class="flex flex-wrap items-center justify-center gap-2.5 mt-4">
-                            <button onclick="hintCrosswordLetter()" class="px-3.5 py-2.5 bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold rounded-xl text-xs flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-lightbulb"></i> Mở 1 chữ cái gợi ý
-                            </button>
-                            <button onclick="clearCrosswordGrid()" class="px-3.5 py-2.5 bg-slate-100 hover:bg-slate-200 text-slate-700 font-bold rounded-xl text-xs flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-eraser"></i> Xóa ô chữ
-                            </button>
-                            <button onclick="checkCrosswordAnswer()" class="px-5 py-2.5 bg-gradient-to-r from-violet-600 to-indigo-600 hover:from-violet-700 hover:to-indigo-700 text-white font-extrabold rounded-xl text-xs sm:text-sm shadow-md flex items-center gap-1.5 transition">
-                                <i class="fa-solid fa-check-double"></i> Kiểm Tra Ô Chữ
-                            </button>
-                        </div>
-                    </div>
-
-                    <div class="space-y-2">
-                        <p class="text-xs font-extrabold uppercase text-slate-500 mb-2">
-                            <i class="fa-solid fa-list-ol text-violet-600 mr-1"></i> Gợi ý các hàng ngang (Clues):
-                        </p>
-                        ${puzzle.rows.map((row, idx) => `
-                            <div class="bg-slate-50 border border-slate-200/80 rounded-xl p-3 flex items-start justify-between gap-2">
-                                <div class="text-xs sm:text-sm">
-                                    <span class="font-black text-violet-700 mr-1.5">Hàng ${idx + 1}:</span>
-                                    <span class="font-semibold text-slate-800">${row.clueEn}</span>
-                                    <span class="block text-xs text-slate-500 mt-0.5 italic">→ ${row.clueVi}</span>
-                                </div>
-                                <button onclick="speakEnglish('${row.clueEn.replace(/'/g, "\'")}')" class="p-2 rounded-lg bg-white border border-slate-200 text-slate-600 hover:text-violet-600 shrink-0" title="Nghe gợi ý tiếng Anh">
-                                    <i class="fa-solid fa-volume-high text-xs"></i>
-                                </button>
-                            </div>
-                        `).join('')}
-                    </div>
-                `;
-                setTimeout(() => {
-                    const firstCell = document.getElementById('cw-cell-0-0');
-                    if (firstCell) firstCell.focus();
-                }, 50);
-            }
-            else if (currentExerciseMode === 'fill_in_ex') {
-                const fillPool = pool.filter(v => v.topic !== 'riddles_topic');
-                const activePool = fillPool.length > 0 ? fillPool : pool;
-                const target = activePool[Math.floor(Math.random() * activePool.length)];
-                currentExData = target;
-                document.getElementById('ex-topic-hint').textContent = `Chủ đề: ${target.topicName}`;
-
-                const escapedWord = target.en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-                const regex = new RegExp(escapedWord, 'i');
-                const blankMask = `<span class="inline-block border-b-2 border-dashed border-fuchsia-600 text-fuchsia-600 px-3 font-mono font-extrabold">? ? ?</span>`;
-
-                let displaySentence = regex.test(target.exEn)
-                    ? target.exEn.replace(regex, blankMask)
-                    : `Từ tiếng Anh tương ứng với "${target.vi}" là: ${blankMask}`;
-
-                workspace.innerHTML = `
-                    <div class="bg-fuchsia-50/70 border border-fuchsia-200 rounded-2xl p-5 mb-5">
-                        <div class="flex items-center justify-between gap-2 mb-2">
-                            <span class="text-xs font-bold text-fuchsia-700 uppercase">Gợi ý nghĩa tiếng Việt:</span>
-                            <button onclick="speakEnglish('${target.exEn.replace(/'/g, "\\'")}')" class="text-xs font-bold bg-fuchsia-600 text-white px-3 py-1.5 rounded-lg flex items-center gap-1.5 hover:bg-fuchsia-700">
-                                <i class="fa-solid fa-volume-high"></i> Nghe câu mẫu
-                            </button>
-                        </div>
-                        <p class="text-base sm:text-lg font-extrabold text-slate-800 mb-4">"${target.exVi}"</p>
-
-                        <div class="bg-white border border-fuchsia-100 rounded-xl p-4 text-center">
-                            <p id="ex-fill-sentence" class="text-lg sm:text-xl font-bold text-slate-900 leading-relaxed">${displaySentence}</p>
-                            <p class="text-xs text-slate-400 mt-2 font-mono">Gợi ý: ${target.en.length} ký tự, bắt đầu bằng "${target.en[0].toUpperCase()}"</p>
-                        </div>
-                    </div>
-
-                    <div class="flex flex-col sm:flex-row gap-3 mb-4">
-                        <input type="text" id="ex-fill-input" autocomplete="off" autocorrect="off" spellcheck="false"
-                               onkeypress="if(event.key==='Enter') checkExFillAnswer()"
-                               placeholder="Nhập từ hoặc cụm từ tiếng Anh còn thiếu..."
-                               class="flex-1 px-4 py-3.5 bg-slate-50 border-2 border-slate-200 rounded-xl text-base font-bold text-slate-800 focus:outline-none focus:border-fuchsia-500 focus:bg-white transition">
-                        <button onclick="hintExFillLetter()" class="px-4 py-3.5 bg-amber-100 hover:bg-amber-200 text-amber-900 font-bold rounded-xl text-xs sm:text-sm transition shrink-0">
-                            <i class="fa-solid fa-lightbulb mr-1"></i> Gợi ý
-                        </button>
-                        <button id="ex-fill-check-btn" onclick="checkExFillAnswer()" class="px-6 py-3.5 bg-gradient-to-r from-fuchsia-600 to-purple-600 hover:from-fuchsia-700 hover:to-purple-700 text-white font-extrabold rounded-xl shadow-md transition active:scale-95 shrink-0">
-                            <i class="fa-solid fa-check mr-1"></i> Kiểm Tra
-                        </button>
-                    </div>
-                `;
-                setTimeout(() => {
-                    const inp = document.getElementById('ex-fill-input');
-                    if (inp) inp.focus();
-                }, 50);
-            }
-        }
-
-        let exFillHintIdx = 0;
-
-        function hintExFillLetter() {
-            if (exAnswered || !currentExData) return;
-            exFillHintIdx++;
-            const inp = document.getElementById('ex-fill-input');
-            if (inp) {
-                inp.value = currentExData.en.slice(0, Math.min(exFillHintIdx + 1, currentExData.en.length));
-                inp.focus();
-            }
-        }
-
-        function checkExFillAnswer() {
-            if (exAnswered || !currentExData) return;
-            const inp = document.getElementById('ex-fill-input');
-            const userVal = (inp ? inp.value : '').trim();
-            if (!userVal) {
-                if (inp) inp.focus();
-                return;
-            }
-
-            exAnswered = true;
-            exFillHintIdx = 0;
-            if (inp) inp.disabled = true;
-            const checkBtn = document.getElementById('ex-fill-check-btn');
-            if (checkBtn) checkBtn.disabled = true;
-
-            const isCorrect = userVal.toLowerCase().replace(/\s+/g, ' ') === currentExData.en.toLowerCase().replace(/\s+/g, ' ');
-            const sentEl = document.getElementById('ex-fill-sentence');
-            if (sentEl) {
-                sentEl.innerHTML = currentExData.exEn.replace(
-                    new RegExp(currentExData.en.replace(/[.*+?^${}()|[\]\\]/g, '\\$&'), 'i'),
-                    `<span class="text-emerald-600 underline font-extrabold">${currentExData.en}</span>`
-                );
-            }
-
-            showExerciseFeedback(isCorrect, currentExData.en, isCorrect ? currentExData.exEn : currentExData.en);
         }
 
         function renderScrambleUI() {
@@ -2387,144 +1682,6 @@
             }
 
             showExerciseFeedback(isCorrect, correctAnswerText, speakTextAfter);
-        }
-
-
-        function checkPassageAnswer(isCorrect, correctAnswerText, btnEl) {
-            if (exAnswered) return;
-            const transcriptBox = document.getElementById('passage-transcript-box');
-            if (transcriptBox) transcriptBox.classList.remove('hidden');
-            checkMultiChoiceAnswer(isCorrect, correctAnswerText, btnEl, correctAnswerText);
-            if (currentExData && currentExData.viExplanation) {
-                const feedbackEl = document.getElementById('ex-feedback');
-                feedbackEl.innerHTML += `<p class="text-xs text-slate-700 mt-2 bg-white/80 rounded-xl p-2.5 border border-slate-200/80">${currentExData.viExplanation}</p>`;
-            }
-        }
-
-        function selectSpecificCrossword(idxStr) {
-            const idx = parseInt(idxStr, 10);
-            const prevIdx = (idx - 1 + CROSSWORD_PUZZLES.length) % CROSSWORD_PUZZLES.length;
-            currentCrossword = CROSSWORD_PUZZLES[prevIdx];
-            generateExercise();
-        }
-
-        function handleCrosswordInput(el, rIdx, cIdx, wordLen) {
-            const val = el.value.replace(/[^a-zA-Z]/g, '').toUpperCase();
-            el.value = val;
-            if (val && cIdx + 1 < wordLen) {
-                const next = document.getElementById(`cw-cell-${rIdx}-${cIdx + 1}`);
-                if (next) next.focus();
-            } else if (val && rIdx + 1 < currentCrossword.rows.length) {
-                const nextRowFirst = document.getElementById(`cw-cell-${rIdx + 1}-0`);
-                if (nextRowFirst) nextRowFirst.focus();
-            }
-        }
-
-        function handleCrosswordKeydown(e, rIdx, cIdx, wordLen) {
-            if (e.key === 'Backspace' && !e.target.value && cIdx > 0) {
-                const prev = document.getElementById(`cw-cell-${rIdx}-${cIdx - 1}`);
-                if (prev) prev.focus();
-            } else if (e.key === 'ArrowRight' && cIdx + 1 < wordLen) {
-                const next = document.getElementById(`cw-cell-${rIdx}-${cIdx + 1}`);
-                if (next) next.focus();
-            } else if (e.key === 'ArrowLeft' && cIdx > 0) {
-                const prev = document.getElementById(`cw-cell-${rIdx}-${cIdx - 1}`);
-                if (prev) prev.focus();
-            } else if (e.key === 'ArrowDown' && rIdx + 1 < currentCrossword.rows.length) {
-                const down = document.getElementById(`cw-cell-${rIdx + 1}-${Math.min(cIdx, currentCrossword.rows[rIdx + 1].word.length - 1)}`);
-                if (down) down.focus();
-            } else if (e.key === 'ArrowUp' && rIdx > 0) {
-                const up = document.getElementById(`cw-cell-${rIdx - 1}-${Math.min(cIdx, currentCrossword.rows[rIdx - 1].word.length - 1)}`);
-                if (up) up.focus();
-            }
-        }
-
-        function hintCrosswordLetter() {
-            if (!currentCrossword || crosswordSolved) return;
-            for (let r = 0; r < currentCrossword.rows.length; r++) {
-                const word = currentCrossword.rows[r].word;
-                for (let c = 0; c < word.length; c++) {
-                    const cell = document.getElementById(`cw-cell-${r}-${c}`);
-                    if (cell && cell.value.toUpperCase() !== word[c]) {
-                        cell.value = word[c];
-                        cell.classList.add('bg-emerald-100', 'text-emerald-900');
-                        cell.focus();
-                        return;
-                    }
-                }
-            }
-        }
-
-        function clearCrosswordGrid() {
-            if (!currentCrossword || crosswordSolved) return;
-            currentCrossword.rows.forEach((row, r) => {
-                for (let c = 0; c < row.word.length; c++) {
-                    const cell = document.getElementById(`cw-cell-${r}-${c}`);
-                    if (cell) {
-                        cell.value = '';
-                        cell.classList.remove('bg-emerald-100', 'bg-rose-100', 'border-emerald-500', 'border-rose-500');
-                    }
-                }
-            });
-            const first = document.getElementById('cw-cell-0-0');
-            if (first) first.focus();
-        }
-
-        function checkCrosswordAnswer() {
-            if (!currentCrossword || crosswordSolved) return;
-            let allCorrect = true;
-            let filledCount = 0;
-            let totalCells = 0;
-
-            currentCrossword.rows.forEach((row, r) => {
-                for (let c = 0; c < row.word.length; c++) {
-                    totalCells++;
-                    const cell = document.getElementById(`cw-cell-${r}-${c}`);
-                    const val = (cell ? cell.value : '').toUpperCase();
-                    if (val) filledCount++;
-                    cell.classList.remove('bg-emerald-100', 'bg-rose-100', 'border-emerald-500', 'border-rose-500');
-                    if (val === row.word[c]) {
-                        cell.classList.add('bg-emerald-100', 'border-emerald-500', 'text-emerald-900');
-                    } else {
-                        allCorrect = false;
-                        if (val) {
-                            cell.classList.add('bg-rose-100', 'border-rose-500', 'text-rose-900');
-                        }
-                    }
-                }
-            });
-
-            const feedbackEl = document.getElementById('ex-feedback');
-            feedbackEl.classList.remove('hidden', 'bg-emerald-100', 'border-emerald-300', 'bg-rose-100', 'border-rose-300', 'bg-amber-100', 'shake-error', 'feedback-pop');
-
-            if (allCorrect) {
-                crosswordSolved = true;
-                exAnswered = true;
-                playBellCorrectSound();
-                addScore(30);
-                feedbackEl.classList.add('bg-emerald-100', 'border', 'border-emerald-300', 'feedback-pop');
-                feedbackEl.innerHTML = `
-                    <div class="text-2xl font-black text-emerald-600 tracking-wider mb-1">
-                        <i class="fa-solid fa-trophy mr-1.5"></i>XUẤT SẮC! (+30 điểm)
-                    </div>
-                    <p class="text-sm font-bold text-emerald-800">
-                        Bạn đã giải hoàn chỉnh ô chữ! Từ khóa hàng dọc là: <span class="px-2.5 py-0.5 bg-amber-300 text-amber-950 rounded-lg font-black">${currentCrossword.keyword}</span> (${currentCrossword.keywordMeaning})
-                    </p>
-                `;
-                speakEnglish(currentCrossword.keyword);
-                document.getElementById('ex-next-btn').classList.remove('hidden');
-            } else {
-                playBuzzerIncorrectSound();
-                feedbackEl.classList.add('bg-rose-100', 'border', 'border-rose-300', 'shake-error');
-                feedbackEl.innerHTML = `
-                    <div class="text-lg font-black text-rose-600 mb-1">
-                        <i class="fa-solid fa-circle-exclamation mr-1"></i>Chưa hoàn tất (${filledCount}/${totalCells} ô đã điền)
-                    </div>
-                    <p class="text-xs sm:text-sm font-bold text-rose-800">
-                        Các ô màu xanh lá đã đúng, các ô màu đỏ hoặc trống cần kiểm tra lại nhé!
-                    </p>
-                `;
-            }
         }
 
         function showExerciseFeedback(isCorrect, correctAnswerText, speakTextAfter = null) {
@@ -2803,18 +1960,16 @@
         // CHUYỂN TAB CHÍNH
         // ==========================================
         function switchTab(tabName) {
-            const tabs = ['vocab', 'exercises', 'fill', 'guide'];
+            const tabs = ['vocab', 'exercises', 'fill'];
             tabs.forEach(t => {
                 const btn = document.getElementById(`tab-${t}`);
                 const sec = document.getElementById(`section-${t}`);
-                if (btn && sec) {
-                    if (t === tabName) {
-                        btn.className = "flex-1 lg:flex-none px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all bg-white text-blue-600 shadow-sm flex items-center justify-center gap-1.5 whitespace-nowrap";
-                        sec.classList.remove('hidden');
-                    } else {
-                        btn.className = "flex-1 lg:flex-none px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 flex items-center justify-center gap-1.5 whitespace-nowrap";
-                        sec.classList.add('hidden');
-                    }
+                if (t === tabName) {
+                    btn.className = "flex-1 lg:flex-none px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all bg-white text-blue-600 shadow-sm flex items-center justify-center gap-1.5 whitespace-nowrap";
+                    sec.classList.remove('hidden');
+                } else {
+                    btn.className = "flex-1 lg:flex-none px-3.5 py-2 rounded-lg text-xs sm:text-sm font-bold transition-all text-slate-600 hover:text-slate-900 flex items-center justify-center gap-1.5 whitespace-nowrap";
+                    sec.classList.add('hidden');
                 }
             });
 
